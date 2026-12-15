@@ -1,0 +1,53 @@
+{
+  "protocol_version": "ptd_diginetica_execution_v2",
+  "parent_preregistration": "diginetica_protocol.json#ptd_diginetica_external_validation_v1",
+  "created_date": "2026-12-15",
+  "state": "source_acquired_preflight_authorized_results_unread",
+  "amendment_reason": "Bind the unchanged preregistered study to an already obtainable official-source archive and freeze a power-feasible chronological split before fitting.",
+  "source": {
+    "dataset": "DIGINETICA / CIKM Cup 2016 Track 2",
+    "archive_name": "dataset-train-diginetica.zip",
+    "bytes": 372730392,
+    "sha256": "b7f22f76d5a058978f913a4bdfa9cd1ecd87dd32037cd73e2e39b41857d28f3a",
+    "where_from_url": "https://drive.usercontent.google.com/download?id=0B7XZSACQf0KdenRmMk8yVUU5LWc",
+    "official_authorization_record": "https://competitions.codalab.org/forums/7901/1941/",
+    "authorization_scope": "The CIKM Cup organizer records that the data provider allowed the labels to be shared for further experiments and report preparation.",
+    "redistribution": "forbidden_by_this_artifact",
+    "required_members": [
+      "train-clicks.csv",
+      "train-purchases.csv",
+      "train-item-views.csv",
+      "train-queries.csv",
+      "products.csv",
+      "product-categories.csv"
+    ]
+  },
+  "chronological_split": {
+    "train": {"start_inclusive": "2016-01-01", "end_exclusive": "2016-04-01"},
+    "validation": {"start_inclusive": "2016-04-01", "end_exclusive": "2016-04-16"},
+    "locked_test": {"start_inclusive": "2016-04-16", "end_inclusive": "source_end"},
+    "selection_basis": "Calendar boundaries were fixed using source date coverage and eligible-cluster counts only, before any model fit, candidate generation, arm comparison, or metric calculation.",
+    "minimum_locked_test_purchase_sessions": 1877
+  },
+  "eligibility": {
+    "minimum_strict_history_events": 5,
+    "target_item_must_be_observed_in_train": true,
+    "equal_order_events_are_not_history": true,
+    "analysis_unit": "unique_session_cluster"
+  },
+  "authorization": {
+    "source_preflight": true,
+    "fit": false,
+    "validation_candidates": false,
+    "validation_label_admission": false,
+    "locked_test_candidates": false,
+    "locked_test_label_admission": false
+  },
+  "immutability": {
+    "parent_preregistration_modified": false,
+    "no_clobber_outputs": true,
+    "fail_on_hash_mismatch": true,
+    "fail_on_schema_mismatch": true,
+    "fail_if_locked_test_gate_below_minimum": true
+  }
+}

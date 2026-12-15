@@ -1,0 +1,150 @@
+{
+  "protocol_version": "ptd_finite_beam_boundary_v3",
+  "state": "locked_test_aggregate_author_authorized_after_trace_audit",
+  "paper_id": "ptd-controlled-factorial",
+  "scientific_question": "Under fixed candidate-generation conditions, does strictly earlier session context in a matched teacher change the true-sum-mass minus max-descendant Recall@600 contrast at finite beam width?",
+  "prior_evidence": {
+    "retailrocket_summary": "research/ptd-negative-external-validation/evidence/summary.json",
+    "yoochoose_validation": "research/ptd-negative-external-validation/evidence/yoochoose_validation.json",
+    "retailrocket_summary_sha256": "47dfdb8112bb424cc162bdb284dbb440cc2ed59472c8e4848685720b8dc063b8",
+    "yoochoose_validation_sha256": "7c69834464b94a4f671e502c3bf6164ad9c4321c2b595f6ae0c2b889e52e7b18",
+    "role": "historical_context_only_not_pooled_not_reopened"
+  },
+  "synthetic_factorial": {
+    "catalog_size": 32768,
+    "factors": {
+      "teacher_context": ["item_only", "strictly_earlier_session_context"],
+      "branching_factor": [8, 32],
+      "purchase_signal_density": [0.02, 0.1],
+      "descendant_mass_concentration": ["concentrated", "diffuse"],
+      "aggregation": ["max_descendant", "true_sum_mass"],
+      "beam_width": [600, 1200],
+      "seed": [16630, 16631, 16632]
+    },
+    "expected_cells": 192,
+    "role": "controlled_boundary_map_not_external_validation"
+  },
+  "public_data_confirmation": {
+    "datasets": ["RetailRocket", "YOOCHOOSE"],
+    "dataset_roles": {
+      "RetailRocket": "validation_only_fixed_historical_split_no_locked_test_access",
+      "YOOCHOOSE": "new_locked_test_confirmation_after_validation_freeze"
+    },
+    "raw_data_redistributed": false,
+    "item_eligibility": "train_observed_only",
+    "minimum_strict_history_events": 5,
+    "same_timestamp_history_policy": "all events sharing visitor/session and timestamp are scored with history from strictly earlier timestamps; the group is appended only after every co-timestamped event is processed",
+    "splits": ["train", "validation", "locked_test"],
+    "teacher_arms": ["sampled_two_head_item_only", "sampled_two_head_strictly_earlier_history"],
+    "aggregation_arms": ["max_descendant", "true_sum_mass"],
+    "candidate_query_cohort": {
+      "rule": "all unique (session_id,timestamp) positions of registered-split purchase events with at least five strictly earlier events; purchase item identity is held out until post-freeze admission",
+      "selection_is_outcome_independent": false,
+      "selection_unit": "purchase_timed_session_timestamp",
+      "target_identity_visible_to_candidate_generation": false,
+      "target_identity_stored_in_candidate_context_artifact": false,
+      "post_freeze_label_rule": "one validation buy label per unique (session_id,timestamp,item_id), matched to its purchase-timed context; targets absent from the train-observed eligible-item universe are excluded and counted",
+      "duplicate_label_policy": "post-freeze data-quality amendment: keep the first raw occurrence of each exact duplicated (session_id,timestamp,item_id) label, report original rows, canonical labels, normalized duplicate keys, and removed rows; retain distinct products at a shared session/timestamp as separate evaluation labels",
+      "storage_rationale": "Purchase Recall requires a query at the purchase time. The former outcome-independent session cohort omitted validation transactions entirely and therefore could not support exact purchase-label admission. Packed traces retain only candidate and prefix codes."
+    },
+    "tree_branching_factors": [8, 32],
+    "beam_widths": [600, 1200],
+    "seeds": [16630, 16631, 16632],
+    "teacher_fits": 12,
+    "student_fits": 48,
+    "validation_evaluation_cells": 96,
+    "yoochoose_locked_test_evaluation_cells": 48,
+    "fixed_teacher_within_candidate_stage_conditions": true,
+    "validation_must_freeze_before_yoochoose_locked_test": true,
+    "retailrocket_locked_test_accessed": false,
+    "yoochoose_locked_test_accessed": true,
+    "yoochoose_locked_test_candidate_rerun_allowed": false
+  },
+  "independent_teacher": {
+    "family": "sampled_two_head_purchase_teacher_v1",
+    "score": "p_click_times_p_click_and_purchase",
+    "contexts": ["item_only", "strictly_earlier_history"],
+    "item_only_forbidden_inputs": ["user_id", "history", "history_length", "request_time", "legacy_teacher_score"],
+    "history_context_input": "strictly_earlier_item_ids_only",
+    "negative_samples_per_positive": 4,
+    "maximum_history_items": 20,
+    "feature_hash_dimension": 262144,
+    "optimizer": "SGDClassifier_log_loss_alpha_1e-5_max_iter_500_tol_none_shuffle_false",
+    "legacy_teacher_score_allowed": false
+  },
+  "student_construction": {
+    "current_implementation": "linear_softmax_node_scorer_reference_v1",
+    "ptd_distillation_training_implemented": true,
+    "synthetic_checkpoint_reproducibility_verified": true,
+    "synthetic_candidate_stage_parity_verified": true,
+    "public_data_train_target_adapter_implemented": true,
+    "target_candidate_sampler_frozen": true,
+    "target_candidate_sampler": {
+      "positive_item": "one observed train transaction",
+      "negative_items": "63 distinct deterministic uniform draws from train-eligible items excluding the positive",
+      "candidates_per_positive": 64,
+      "query_seed": "sha256(global_seed,visitor_id,timestamp,item_id)",
+      "teacher_scores_used_at_retrieval": false
+    },
+    "validation_label_blind_inference_adapter_implemented": true,
+    "validation_label_admission_from_frozen_traces_implemented": true,
+    "purchase_timed_target_blind_context_adapter_implemented": true,
+    "purchase_timed_packed_label_admission_implemented": true,
+    "aggregate_interaction_evaluator_implemented": true,
+    "locked_test_packed_label_admission_implemented": true,
+    "train_only_checkpoint_generation_allowed": true,
+    "public_data_evaluation_allowed": true,
+    "future_public_data_evaluation_allowed": false,
+    "completed_validation_exception": "A bounded YOOCHOOSE validation label admission and aggregate evaluation was performed under the explicit author waiver recorded outside the public artifact. It is validation-only and must disclose that independent review was waived.",
+    "completed_locked_test_exception": "One YOOCHOOSE locked-test aggregate was admitted only after the full 48-trace candidate matrix and its independent trace audit completed. The study author explicitly authorized the opening; independent review was not completed, and candidate reruns or further label admissions are prohibited.",
+    "required_before_freeze": [
+      "freeze_validation_label_admission_and_metric_match",
+      "implement_purchase_timed_packed_label_admission",
+      "bind_public_runtime_and_input_digests",
+      "independent_review_before_validation_or_locked_test"
+    ]
+  },
+  "preflight": {
+    "retailrocket": "evidence/retailrocket_source_preflight.json",
+    "retailrocket_prepared_inputs_verified": true,
+    "yoochoose": "evidence/yoochoose_source_preflight.json",
+    "yoochoose_full_scan_verified": true,
+    "retailrocket_full_scan_verified": true,
+    "public_data_contract_freeze_authorized": false
+  },
+  "confirmatory_family": {
+    "primary_metric": "purchase_recall_at_600",
+    "supporting_metric": "first_prune_correct_purchase_path_survival",
+    "primary_width": 1200,
+    "primary_tree_branching_factor": 8,
+    "estimand": "(contextual_true_sum-contextual_max)-(item_only_true_sum-item_only_max)",
+    "analysis_unit": "user_or_session_cluster",
+    "bootstrap_repetitions": 10000,
+    "bootstrap_seed": 16630,
+    "confirmatory_dataset": "YOOCHOOSE",
+    "multiplicity": "Holm across YOOCHOOSE Recall and path-survival endpoints",
+    "retailrocket_role": "validation_only_not_pooled_not_confirmatory"
+  },
+  "validation_evidence": {
+    "yoochoose_summary": "evidence/yoochoose_controlled_validation_summary_v2.json",
+    "classification": "validation_only_author_waiver_not_confirmatory",
+    "locked_test_accessed": false,
+    "permitted_inference": "Report the observed validation result and its limitations; do not call it a confirmation or use it to tune or open the locked test."
+  },
+  "locked_test_evidence": {
+    "yoochoose_summary": "evidence/yoochoose_locked_test_summary_v1.json",
+    "classification": "locked_test_author_authorized_after_complete_trace_audit_not_independently_reviewed",
+    "locked_test_accessed": true,
+    "candidate_rerun_allowed": false,
+    "permitted_inference": "Report the one preregistered aggregate with author-authorization and no-independent-review disclosure; do not use it to tune, rerun, or pool effects across datasets."
+  },
+  "publication_constraints": {
+    "aggregate_outputs_only": true,
+    "forbid_raw_events": true,
+    "forbid_row_level_candidates": true,
+    "forbid_internal_paths": true,
+    "forbid_credentials": true,
+    "review_waiver_disclosure_required": true,
+    "diginetica_scope": "future_independent_external_validation"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "ptd_synthetic_boundary_summary_v1",
+  "evidence_state": "synthetic_mechanism_map_not_public_data_confirmation",
+  "source_result_sha256": "521348b42ff17237f739f0de08b128d17fea4af9b382c5270f1060cf23308509",
+  "catalog_size": 32768,
+  "queries_per_cell": 256,
+  "registered_cells": 192,
+  "comparison_cells_after_seed_averaging": 32,
+  "contrast": "true_sum_mass_minus_max_descendant",
+  "purchase_recall_at_600_direction_counts": {"positive": 8, "negative": 22, "zero": 2},
+  "first_prune_path_survival_direction_counts": {"positive": 12, "negative": 19, "zero": 1},
+  "nonzero_same_direction_recall_and_survival": {"same_direction": 24, "eligible_comparisons": 29},
+  "interpretation": "Under this explicitly synthetic score generator, the aggregation contrast changes sign across the registered factor combinations. The map demonstrates conditional behavior of the simulator only; it is neither an external validation nor evidence for causal mediation."
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "ptd_yoochoose_locked_test_public_summary_v1",
+  "evidence_state": "locked_test_aggregate_author_authorized_after_trace_audit",
+  "dataset": "YOOCHOOSE",
+  "scope": "one locked-test aggregate; no candidate rerun and no cross-dataset pooling",
+  "review_status": {
+    "independent_review_completed": false,
+    "disclosure": "The opening was authorized by the study author after the complete candidate matrix and trace audit; it must not be represented as independently reviewed."
+  },
+  "bindings": {
+    "locked_aggregate_sha256": "44fa3aee9068b82d9a69d47f7239ca7a9ec06e01fef130c47c941bb708fc5ee9",
+    "trace_manifest_sha256": "77d12f7cf7dd62e1d7e8c1279bbc7375a20a1f67c4ed53a4927cf53703b355db",
+    "trace_audit_sha256": "690a76a14fd6bd13b20435c49e24b19253942a9613078124449d107967ec0b59",
+    "context_manifest_sha256": "b579ac72e5182e9040c91d5ccc510d1a658a1388b63be9e86622ed2d2d58da46",
+    "checkpoint_manifest_sha256": "8036300b9da0865615f18f8e11589e94163f79809e1a7a135b11110739e163d1",
+    "eligible_items_sha256": "357077792f683833c8a3a98f2d6d13d754ff1821805d09d7dd6ef73ecd7cd629"
+  },
+  "matrix": {
+    "traces": 48,
+    "queries_per_trace": 126477,
+    "fixed_tree_seeds": [16630, 16631, 16632],
+    "return_k": 600,
+    "primary_branching_factor": 8,
+    "primary_beam_width": 1200
+  },
+  "labels": {
+    "raw_locked_test_purchase_rows": 189395,
+    "canonical_labels": 189323,
+    "exact_duplicate_rows_removed": 72,
+    "pre_locked_rows_seen_without_item_identity": 961358,
+    "session_clusters": 22388
+  },
+  "primary_interaction": {
+    "estimand": "(history_true_sum-history_max)-(item_only_true_sum-item_only_max)",
+    "purchase_recall_at_600": {
+      "estimate_percentage_points": -0.021811550538862443,
+      "ci95_percentage_points": [-0.0555190978382499, 0.011066978158066838],
+      "holm_adjusted_p": 0.24797520247975202
+    },
+    "first_prune_target_path_survival": {
+      "estimate_percentage_points": -0.04630075583921657,
+      "ci95_percentage_points": [-0.10208292834588172, 0.012576857330053611],
+      "holm_adjusted_p": 0.24797520247975202
+    },
+    "interpretation": "Neither registered primary endpoint rejects the null after Holm correction; the locked test does not support the teacher-context interaction hypothesis."
+  },
+  "registered_sensitivities": {
+    "status": "descriptive_only_not_used_for_model_or_hypothesis_selection",
+    "b8_w600_recall_estimate_percentage_points": -0.020604032016395784,
+    "b32_w600_recall_estimate_percentage_points": 0.02380324015338571,
+    "b32_w1200_recall_estimate_percentage_points": 0.008053073422914404
+  },
+  "privacy": "aggregate_only_no_raw_events_purchase_items_query_keys_cluster_keys_or_candidate_rows"
+}

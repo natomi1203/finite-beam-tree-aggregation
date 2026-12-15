@@ -1,0 +1,310 @@
+\documentclass[sigconf,nonacm,natbib=true]{acmart}
+\usepackage{amsmath,booktabs,microtype}
+\setlength{\emergencystretch}{2em}
+\setcopyright{none}
+\settopmatter{printacmref=false,printccs=false,printfolios=true}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\newcommand{\ptd}{\textsc{PTD}}
+\newcommand{\tsm}{\textsc{True-Sum}}
+\newcommand{\mxd}{\textsc{Max}}
+
+\title{Finite-Beam Tree Aggregation:\\
+Controlled and Falsification Studies}
+\author{Naoyuki Tomita}
+\affiliation{\institution{Independent Researcher}\city{Tokyo}\country{Japan}}
+
+\begin{abstract}
+Information-preserving descendant aggregation is appealing for a tree retriever:
+a child can receive the total utility of its eligible descendants rather than
+only its best descendant's utility. Whether that property improves finite-beam
+purchase retrieval is nevertheless empirical, because an early beam decision
+can permanently remove a target path. We report a controlled study of \tsm{}
+versus \mxd{} aggregation in purchase-aware tree distillation and an
+independently preregistered adaptive-rule falsification study. A matched
+item-only versus strictly-earlier-history teacher defines the controlled
+primary interaction, measured by session-cluster-equal purchase Recall@600 at
+width 1200 and branching factor 8. An audit-gated YOOCHOOSE locked-test
+aggregate finds no support for that interaction: $-0.0218$ percentage points
+(95\% CI from $-0.0555$ to $0.0111$; Holm $p=.248$). The separate OTTO locked test
+finds no adaptive advantage for a label-blind frontier-only rank mixture over
+either fixed rule at its primary width: adaptive minus \mxd{} is $-0.0065$
+points (95\% CI from $-0.0396$ to $0.0263$; Holm $p=1.0$), while adaptive minus
+\tsm{} is $0.0000$ points (95\% CI from $-0.0102$ to $0.0102$; Holm $p=1.0$). These
+estimates are not pooled. A separately frozen calendar-split DIGINETICA
+locked test also does not support the interaction: $-0.0098$ percentage points
+(95\% CI from $-0.1052$ to $0.0817$; Holm $p=1.0$). The results do not
+establish why earlier cross-dataset contrasts differed; they preserve
+reproducible null and falsification results.
+\end{abstract}
+\keywords{candidate generation, recommender systems, tree retrieval, knowledge distillation, beam search, reproducibility}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+Recommendation systems commonly retrieve a manageable candidate set before a
+richer ranker scores it~\citep{covington2016youtube}. Tree-based retrieval
+assigns items to leaves and makes a sequence of sibling decisions, yielding
+logarithmic traversal cost in the catalog size under a fixed tree and beam
+budget~\citep{zhu2018tdm}. Tree
+construction and node supervision therefore matter: a target item cannot be
+returned once an ancestor path is pruned.
+
+This paper studies one narrow design choice in purchase-aware tree distillation
+(\ptd{}). Let a frozen teacher assign nonnegative utility to items. At an
+internal node, \mxd{} scores a child by its best eligible descendant, while
+\tsm{} scores it by the sum of eligible descendant utility. The latter retains
+additive information, but it does not guarantee that a finite beam retains a
+purchase path. This is related to, but distinct from, the known mismatch
+between node-wise objectives and beam-search retrieval~\citep{zhuo2020otm}.
+
+Earlier work in this repository recorded positive and negative validation
+contrasts on distinct public datasets. Those studies did not isolate teacher
+construction, tree structure, event density, catalog support, and pruning. We
+therefore do not treat finite-beam reachability as an explanation. We test a
+more modest, falsifiable proposition: holding the public-data pipeline, split,
+student construction, seeds, candidate universe, and retrieval code fixed,
+does adding strictly earlier session context to a matched teacher alter the
+\tsm{}--\mxd{} purchase-retrieval contrast?
+
+\section{Background and question}
+Tree-based deep models turn large-catalog recommendation into top-down
+classification over an item tree~\citep{zhu2018tdm}. Subsequent work explores
+jointly optimizing a tree index and preference model~\citep{zhu2019jtm}, while
+recent work explicitly modifies within-level training to better align tree
+scores with beam search~\citep{liu2026dtr}. These approaches address broader
+train--search alignment; they do not make a local sibling aggregation objective
+equivalent to a globally optimal finite-beam result. Knowledge distillation
+transfers a teacher's behavior to a smaller deployable model~\citep{hinton2015kd,tang2018ranking},
+and structured distillation can use local factorized targets even when teacher
+and student structures differ~\citep{wang2021structural}. These precedents
+motivate our construction but rule out a first-claim.
+
+Let $q_T(u,i)\geq0$ be a frozen teacher score for request $u$ and eligible
+item $i$. For a child $c$ with eligible descendants $D(c)$, the two internal
+targets are
+\begin{equation}
+ a_{\mathrm{sum}}(u,c)=\sum_{i\in D(c)}q_T(u,i), \qquad
+ a_{\mathrm{max}}(u,c)=\max_{i\in D(c)}q_T(u,i).
+\end{equation}
+\tsm{} preserves additive descendant utility; it is not generally a
+subtree-event probability or proof of better top-$K$ retrieval. A finite beam
+may prune a child despite its eventual leaf being useful.
+
+\begin{figure}[t]
+\centering
+\fbox{\parbox{.92\columnwidth}{\centering\small
+Matched teacher context $\rightarrow$ internal aggregation $\rightarrow$
+first beam prune $\rightarrow$ target-path survival $\rightarrow$
+returned Recall@600}}
+\caption{Observed retrieval sequence. It depicts the evaluated pipeline, not
+an identified causal mediation model.}
+\label{fig:mechanism}
+\end{figure}
+
+\section{Design}
+\subsection{Matched public-data experiment}
+We normalize RetailRocket and YOOCHOOSE independently using chronological
+train, validation, and locked-test partitions. RetailRocket is retained as a
+fixed historical validation comparison; its locked test is never reopened.
+YOOCHOOSE is the confirmatory dataset for the present controlled experiment;
+it was released for the RecSys Challenge as an e-commerce session and purchase
+prediction task~\citep{benshimon2015yoochoose}.
+Each query has at least five strictly earlier events. All candidates, training
+targets, and evaluable purchase labels must be train-observed items. Events at
+the same timestamp use history from strictly earlier timestamps, then append
+as a group, preventing arbitrary row order from creating same-timestamp
+leakage.
+
+For every seed, the item-only teacher receives no session identifier, history,
+history length, request time, or session-derived feature. The contextual
+teacher receives only strictly earlier item identities. The two arms share a
+sampled two-head purchase-teacher family, feature hashing, examples, optimizer,
+budget, calibration procedure, student architecture, tree construction, and
+candidate universe. A frozen teacher checkpoint is shared across the two
+aggregation arms. Search widths change only inference.
+
+The public design comprises 12 teacher fits, 48 student fits, 96 validation
+cells, and 48 YOOCHOOSE locked-test cells: two teacher contexts, two
+aggregations, two branching factors (8 and 32), two widths (600 and 1200), and
+three fixed seeds (16630, 16631, 16632). The primary cell is branching factor
+8 and width 1200. Width 600 and branching factor 32 are registered
+sensitivities, not alternatives selected after observing results.
+
+\subsection{Estimand and safeguards}
+For context $t\in\{\mathrm{item},\mathrm{history}\}$ and aggregation
+$a\in\{\mathrm{max},\mathrm{sum}\}$, let $R_{t,a}$ be
+session-cluster-equal purchase Recall@600. The primary estimand is
+\begin{equation}
+ \Delta=(R_{\mathrm{history,sum}}-R_{\mathrm{history,max}})
+ -(R_{\mathrm{item,sum}}-R_{\mathrm{item,max}}).
+\label{eq:interaction}
+\end{equation}
+The supporting endpoint substitutes first-prune correct-purchase-path survival.
+For each seed, rates are averaged within a session; rates are then averaged
+over the three fixed tree seeds before a 10,000-draw paired session-cluster
+bootstrap (seed 16630). Holm correction is applied across the two width-1200
+endpoints.
+
+Candidate generation is target-blind: purchase timing defines a query schedule,
+but the purchased item identity is neither parsed nor stored during candidate
+generation. The locked candidate matrix contains 48 traces of 126,477 queries
+each. A separate audit rebuilt every tree, checked bound SHA-256 identities,
+verified 600 unique candidate codes per query, and verified every first-prune
+prefix before the one permitted label admission. The opening was explicitly
+authorized by the study author; it was not independently reviewed. This
+disclosure is a limitation rather than a substitute for independent review.
+Candidate reruns, further label admissions, and post-result selection are
+prohibited.
+
+\section{Results}
+\subsection{Synthetic boundary map and validation}
+A 192-cell synthetic map crosses teacher context, aggregation, branching
+factor, purchase-signal density, descendant-mass concentration, width, and
+seed in a 32,768-item catalog. With its stipulated generator, the
+seed-averaged \tsm{}--\mxd{} Recall contrast is positive in 8, negative in
+22, and zero in 2 of 32 non-seed factor combinations. This only shows that the
+generator permits condition-dependent signs; it is not public-data evidence.
+
+The YOOCHOOSE validation matrix was admitted under an author waiver of the
+independent-review gate. Its primary Recall interaction was $+0.001$ percentage
+points (95\% CI from $-0.020$ to $0.023$; Holm $p=.905$). Path survival was $-0.150$
+points (95\% CI from $-0.194$ to $-0.106$; Holm $p=.00040$). Consequently,
+validation does not support the teacher-context explanation and did not select
+the locked-test specification.
+
+\subsection{Exploratory descendant-mass sweep}
+After the registered analyses, we ran a separate, data-free generator sweep
+without changing any public-data result or selecting a public-data
+specification. Holding the synthetic 8-ary tree and local target bonus fixed,
+we varied extra descendant mass in the target sibling block from 0.00 to 0.30.
+At width 600, the mean \tsm{}--\mxd{} Recall@600 contrast changed from
+$-7.55$ points at mass 0.00 to $+1.04$ at 0.12 and $+6.77$ at 0.24. At width
+1200 it changed from $-4.17$ to $+0.26$ points over the first two values; at
+width 2400 it was near zero across much of the grid. This is a constructive
+counterexample to a universal aggregation ordering in the stipulated generator.
+It does not identify descendant mass in any public dataset, establish that
+path survival mediates Recall, or provide a post-hoc explanation of the
+cross-dataset contrasts.
+
+\subsection{Locked-test result}
+The locked test contains 189,395 purchase rows. Canonicalization removes 72
+exact duplicate rows, leaving 189,323 labels across 22,388 session clusters.
+Table~\ref{tab:results} reports the prespecified endpoints. Both confidence
+intervals cross zero, and both Holm-adjusted $p$-values are .248. Thus the
+locked test does not support the hypothesized interaction. The conclusion is
+not that \tsm{} is universally ineffective: it is that the registered
+teacher-context interaction is not supported in this controlled
+implementation.
+
+\begin{table}[t]
+\caption{YOOCHOOSE primary locked-test interaction at branching factor 8 and
+beam width 1200. Effects are percentage points: positive values favor a larger
+\tsm{}--\mxd{} contrast with strictly earlier history than with the matched
+item-only teacher.}
+\label{tab:results}
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Endpoint & Estimate & 95\% CI & Holm $p$ \\
+\midrule
+Recall@600 & $-0.0218$ & $[-0.0555,0.0111]$ & .248 \\
+Path survival & $-0.0463$ & $[-0.1021,0.0126]$ & .248 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The registered descriptive sensitivity Recall interactions are $-0.0206$
+points at $(b=8,w=600)$, $+0.0238$ at $(b=32,w=600)$, and $+0.0081$ at
+$(b=32,w=1200)$. We do not interpret these as selected evidence or pool them
+with the primary endpoint.
+
+\subsection{External replication}
+The original DIGINETICA date-disjoint feasibility branch stopped with 618
+eligible purchase sessions, below its 1,877-session gate, before fitting or
+label admission. We preserve that stop as a separate record. A subsequently
+frozen calendar-split execution bound the same official archive before fitting,
+used a leakage-safe within-session event order, and passed its prefit gate with
+2,003 locked-test purchase sessions. It fixed the same contexts, aggregation
+arms, tree factors, widths, seeds, and two-endpoint Holm family as the
+controlled study, but is not statistically pooled with YOOCHOOSE.
+
+After all 48 validation traces were frozen and evaluated, all 48 locked-test
+traces were frozen before a single aggregate-only label admission. Of 8,591
+canonical locked purchase rows, 2,911 train-eligible labels at registered
+contexts were admitted across 2,003 session clusters. At the primary cell, the
+Recall@600 interaction was $-0.0098$ percentage points (95\% CI from
+$-0.1052$ to $0.0817$; Holm $p=1.0$); path survival was $+0.0200$ points
+(95\% CI from $-0.0993$ to $0.1351$; Holm $p=1.0$). Thus neither endpoint
+supports the teacher-context interaction in this external execution. The
+calendar split was selected from source coverage and eligible-cluster counts
+before fitting, not from arm outcomes; it nevertheless does not identify why
+historical cross-dataset contrasts differed.
+
+\section{Independent adaptive-rule falsification}
+The OTTO study was preregistered independently of the controlled factorial
+experiment, separating its planned confirmatory comparison from post-outcome
+adaptation~\citep{nosek2018preregistration}. Its estimand is not the
+teacher-context interaction: it compares a
+label-blind rank-utility mixture, using only the current tree structure and
+frontier state, with each fixed aggregation rule. The gate, tree seeds, beam
+widths, candidate matrix, and cluster-bootstrap procedure were fixed before
+outcome admission. It is therefore neither a new factorial cell nor a basis to
+select the YOOCHOOSE model. Effect sizes, confidence intervals, and $p$-values
+are not pooled across the studies.
+
+The OTTO execution used separate frozen 10,000-query validation and locked-test
+cohorts. All 18 locked candidate cells (three arms, three seeds, two beam
+widths) were audited and frozen before a single aggregate-only label admission.
+At the primary width of 1200, there were 9,852 session clusters. Adaptive minus
+\mxd{} Recall@600 was $-0.0065$ percentage points (95\% CI from $-0.0396$
+to $0.0263$; Holm $p=1.0$). Adaptive minus \tsm{} was $0.0000$ points
+(95\% CI from $-0.0102$ to $0.0102$; Holm $p=1.0$). Width 600 was sensitivity-only
+and likewise non-significant. First-prune path survival is a supporting
+diagnostic; it neither establishes mediation nor changes the null primary
+result.
+
+The adaptive study thus falsifies one simple practical resolution of the
+boundary problem: the registered frontier-only gate did not demonstrate a
+robust advantage over fixed rules. It neither establishes a universal fixed
+rule nor proves that the same factors explain the historical RetailRocket and
+YOOCHOOSE contrast.
+
+\section{Limitations and reproducibility}
+The experiment identifies only its registered interaction in this public-data
+implementation. It does not explain the earlier RetailRocket--YOOCHOOSE
+difference, establish a causal path-survival mechanism, demonstrate online
+lift, or transfer to another catalog. The OTTO result falsifies only its
+specified gate, not every adaptive policy. The author-approved rather than
+independently reviewed YOOCHOOSE locked-test opening is a further limitation.
+The post-preregistration mass sweep is generator evidence only and cannot
+upgrade these limits. An integrated evidence ledger binds each result to its
+aggregate source and explicitly prohibits pooled inference.
+The DIGINETICA review waiver is a limitation; it is not independent oversight.
+The public artifact contains source and environment instructions, contracts,
+aggregate reports, input SHA-256 identities, and no-clobber execution code; it
+excludes raw sessions, row-level candidates, purchase identities, internal
+storage paths, and credentials. The artifact is available on
+\href{https://github.com/natomi1203/finite-beam-tree-aggregation}{GitHub}.
+
+\section{AI-assisted review disclosure}
+General-purpose language models were used to generate adversarial review
+questions and identify passages requiring clarification. The author verified
+experimental values against immutable aggregate artifacts and checked final
+claim boundaries. AI systems did not supply experimental outcomes or replace
+the author's judgment about results, citations, or conclusions.
+
+\section{Conclusion}
+Information-preserving aggregation alone is not a sufficient condition for a
+finite-beam retrieval gain. In the audit-gated YOOCHOOSE locked test, the
+teacher-context interaction is not supported; the separately frozen
+DIGINETICA locked test likewise does not support it; and in the separate OTTO
+locked test, the registered frontier-only adaptive gate does not improve on
+fixed rules. These unpooled results rule out neither aggregation rule nor
+identify the source of earlier cross-dataset contrasts. They instead narrow the
+next question to a newly preregistered controlled manipulation of a specific
+candidate-tree or search-budget factor, without reopening any locked test.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}

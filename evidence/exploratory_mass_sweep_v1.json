@@ -1,0 +1,2283 @@
+{
+  "aggregate": [
+    {
+      "branch_mass_per_leaf": 0.0,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": -0.078125,
+        "purchase_recall_at_600": -0.07552083333333333
+      },
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.03,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.018229166666666668,
+        "purchase_recall_at_600": -0.0390625
+      },
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.06,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.020833333333333332,
+        "purchase_recall_at_600": -0.0234375
+      },
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.09,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1328125,
+        "purchase_recall_at_600": -0.015625
+      },
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.12,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.20572916666666666,
+        "purchase_recall_at_600": 0.010416666666666666
+      },
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.15,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2421875,
+        "purchase_recall_at_600": 0.026041666666666668
+      },
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.18,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2630208333333333,
+        "purchase_recall_at_600": 0.03125
+      },
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.21,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2734375,
+        "purchase_recall_at_600": 0.033854166666666664
+      },
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.24,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.3072916666666667,
+        "purchase_recall_at_600": 0.06770833333333333
+      },
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.27,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2864583333333333,
+        "purchase_recall_at_600": 0.057291666666666664
+      },
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.3,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.23958333333333334,
+        "purchase_recall_at_600": 0.0546875
+      },
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.0,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": -0.013020833333333334,
+        "purchase_recall_at_600": -0.041666666666666664
+      },
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.03,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.09635416666666667,
+        "purchase_recall_at_600": -0.0234375
+      },
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.06,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.12760416666666666,
+        "purchase_recall_at_600": -0.005208333333333333
+      },
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.09,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.22916666666666666,
+        "purchase_recall_at_600": 0.0
+      },
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.12,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.296875,
+        "purchase_recall_at_600": 0.0026041666666666665
+      },
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.15,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2994791666666667,
+        "purchase_recall_at_600": 0.013020833333333334
+      },
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.18,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2734375,
+        "purchase_recall_at_600": 0.015625
+      },
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.21,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2421875,
+        "purchase_recall_at_600": 0.013020833333333334
+      },
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.24,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.25,
+        "purchase_recall_at_600": 0.015625
+      },
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.27,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.21875,
+        "purchase_recall_at_600": 0.018229166666666668
+      },
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.3,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1796875,
+        "purchase_recall_at_600": 0.020833333333333332
+      },
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.0,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.03125,
+        "purchase_recall_at_600": -0.013020833333333334
+      },
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.03,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.15625,
+        "purchase_recall_at_600": 0.0026041666666666665
+      },
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.06,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1796875,
+        "purchase_recall_at_600": 0.0078125
+      },
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.09,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.203125,
+        "purchase_recall_at_600": 0.0
+      },
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.12,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.19270833333333334,
+        "purchase_recall_at_600": 0.005208333333333333
+      },
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.15,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.16666666666666666,
+        "purchase_recall_at_600": 0.0026041666666666665
+      },
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.18,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.140625,
+        "purchase_recall_at_600": 0.005208333333333333
+      },
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.21,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.109375,
+        "purchase_recall_at_600": 0.0
+      },
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.24,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.09114583333333333,
+        "purchase_recall_at_600": 0.005208333333333333
+      },
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.27,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.09114583333333333,
+        "purchase_recall_at_600": 0.0026041666666666665
+      },
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.3,
+      "mean_delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.044270833333333336,
+        "purchase_recall_at_600": 0.0026041666666666665
+      },
+      "width": 2400
+    }
+  ],
+  "branch_mass_per_leaf_grid": [
+    0.0,
+    0.03,
+    0.06,
+    0.09,
+    0.12,
+    0.15,
+    0.18,
+    0.21,
+    0.24,
+    0.27,
+    0.3
+  ],
+  "cells": [
+    {
+      "branch_mass_per_leaf": 0.0,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": -0.1328125,
+        "purchase_recall_at_600": -0.0859375
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.34375,
+          "purchase_recall_at_600": 0.15625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.2109375,
+          "purchase_recall_at_600": 0.0703125
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.0,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": -0.046875,
+        "purchase_recall_at_600": -0.078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.3203125,
+          "purchase_recall_at_600": 0.1796875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.2734375,
+          "purchase_recall_at_600": 0.1015625
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.0,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": -0.0546875,
+        "purchase_recall_at_600": -0.0625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.3203125,
+          "purchase_recall_at_600": 0.1640625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.265625,
+          "purchase_recall_at_600": 0.1015625
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.03,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.0859375,
+        "purchase_recall_at_600": -0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.21875,
+          "purchase_recall_at_600": 0.1015625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.3046875,
+          "purchase_recall_at_600": 0.0859375
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.03,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": -0.0078125,
+        "purchase_recall_at_600": -0.0390625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.2421875,
+          "purchase_recall_at_600": 0.109375
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.234375,
+          "purchase_recall_at_600": 0.0703125
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.03,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": -0.0234375,
+        "purchase_recall_at_600": -0.0625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.3359375,
+          "purchase_recall_at_600": 0.15625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.3125,
+          "purchase_recall_at_600": 0.09375
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.06,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.015625,
+        "purchase_recall_at_600": -0.0234375
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.390625,
+          "purchase_recall_at_600": 0.1953125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.40625,
+          "purchase_recall_at_600": 0.171875
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.06,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.0234375,
+        "purchase_recall_at_600": -0.0390625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.4296875,
+          "purchase_recall_at_600": 0.203125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.453125,
+          "purchase_recall_at_600": 0.1640625
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.06,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.0234375,
+        "purchase_recall_at_600": -0.0078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.375,
+          "purchase_recall_at_600": 0.15625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.3984375,
+          "purchase_recall_at_600": 0.1484375
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.09,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.109375,
+        "purchase_recall_at_600": -0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.390625,
+          "purchase_recall_at_600": 0.140625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.5,
+          "purchase_recall_at_600": 0.125
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.09,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1484375,
+        "purchase_recall_at_600": -0.0078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.3984375,
+          "purchase_recall_at_600": 0.125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.546875,
+          "purchase_recall_at_600": 0.1171875
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.09,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.140625,
+        "purchase_recall_at_600": -0.0234375
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.4140625,
+          "purchase_recall_at_600": 0.1640625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.5546875,
+          "purchase_recall_at_600": 0.140625
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.12,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2890625,
+        "purchase_recall_at_600": 0.046875
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.390625,
+          "purchase_recall_at_600": 0.1484375
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.6796875,
+          "purchase_recall_at_600": 0.1953125
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.12,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1015625,
+        "purchase_recall_at_600": -0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.515625,
+          "purchase_recall_at_600": 0.21875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.6171875,
+          "purchase_recall_at_600": 0.203125
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.12,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2265625,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.4765625,
+          "purchase_recall_at_600": 0.234375
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.703125,
+          "purchase_recall_at_600": 0.234375
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.15,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.28125,
+        "purchase_recall_at_600": 0.03125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.515625,
+          "purchase_recall_at_600": 0.203125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.796875,
+          "purchase_recall_at_600": 0.234375
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.15,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2734375,
+        "purchase_recall_at_600": 0.03125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.4765625,
+          "purchase_recall_at_600": 0.2265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.75,
+          "purchase_recall_at_600": 0.2578125
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.15,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.171875,
+        "purchase_recall_at_600": 0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.5703125,
+          "purchase_recall_at_600": 0.2421875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.7421875,
+          "purchase_recall_at_600": 0.2578125
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.18,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2265625,
+        "purchase_recall_at_600": 0.0390625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.6484375,
+          "purchase_recall_at_600": 0.265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.875,
+          "purchase_recall_at_600": 0.3046875
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.18,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.25,
+        "purchase_recall_at_600": 0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.6015625,
+          "purchase_recall_at_600": 0.2421875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.8515625,
+          "purchase_recall_at_600": 0.2578125
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.18,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.3125,
+        "purchase_recall_at_600": 0.0390625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.578125,
+          "purchase_recall_at_600": 0.203125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.890625,
+          "purchase_recall_at_600": 0.2421875
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.21,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2578125,
+        "purchase_recall_at_600": 0.0234375
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.671875,
+          "purchase_recall_at_600": 0.296875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9296875,
+          "purchase_recall_at_600": 0.3203125
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.21,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.3125,
+        "purchase_recall_at_600": 0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.6328125,
+          "purchase_recall_at_600": 0.2421875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9453125,
+          "purchase_recall_at_600": 0.2578125
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.21,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.25,
+        "purchase_recall_at_600": 0.0625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.6640625,
+          "purchase_recall_at_600": 0.2421875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9140625,
+          "purchase_recall_at_600": 0.3046875
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.24,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.3515625,
+        "purchase_recall_at_600": 0.109375
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.640625,
+          "purchase_recall_at_600": 0.2265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9921875,
+          "purchase_recall_at_600": 0.3359375
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.24,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.3046875,
+        "purchase_recall_at_600": 0.0625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.6640625,
+          "purchase_recall_at_600": 0.2578125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.96875,
+          "purchase_recall_at_600": 0.3203125
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.24,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.265625,
+        "purchase_recall_at_600": 0.03125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.703125,
+          "purchase_recall_at_600": 0.265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.96875,
+          "purchase_recall_at_600": 0.296875
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.27,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.296875,
+        "purchase_recall_at_600": 0.078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.6796875,
+          "purchase_recall_at_600": 0.2265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9765625,
+          "purchase_recall_at_600": 0.3046875
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.27,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.3046875,
+        "purchase_recall_at_600": 0.0625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.6875,
+          "purchase_recall_at_600": 0.265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9921875,
+          "purchase_recall_at_600": 0.328125
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.27,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2578125,
+        "purchase_recall_at_600": 0.03125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.7421875,
+          "purchase_recall_at_600": 0.3125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.34375
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.3,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.203125,
+        "purchase_recall_at_600": 0.03125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.796875,
+          "purchase_recall_at_600": 0.3046875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.3359375
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.3,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2578125,
+        "purchase_recall_at_600": 0.078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.734375,
+          "purchase_recall_at_600": 0.296875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9921875,
+          "purchase_recall_at_600": 0.375
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.3,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2578125,
+        "purchase_recall_at_600": 0.0546875
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.7421875,
+          "purchase_recall_at_600": 0.3125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.3671875
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 600
+    },
+    {
+      "branch_mass_per_leaf": 0.0,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": -0.015625,
+        "purchase_recall_at_600": -0.0546875
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.421875,
+          "purchase_recall_at_600": 0.15625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.40625,
+          "purchase_recall_at_600": 0.1015625
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.0,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": -0.046875,
+        "purchase_recall_at_600": -0.0390625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.5078125,
+          "purchase_recall_at_600": 0.1796875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.4609375,
+          "purchase_recall_at_600": 0.140625
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.0,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.0234375,
+        "purchase_recall_at_600": -0.03125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.390625,
+          "purchase_recall_at_600": 0.1640625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.4140625,
+          "purchase_recall_at_600": 0.1328125
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.03,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.0859375,
+        "purchase_recall_at_600": -0.0234375
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.40625,
+          "purchase_recall_at_600": 0.1015625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.4921875,
+          "purchase_recall_at_600": 0.078125
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.03,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1328125,
+        "purchase_recall_at_600": -0.03125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.375,
+          "purchase_recall_at_600": 0.109375
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.5078125,
+          "purchase_recall_at_600": 0.078125
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.03,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.0703125,
+        "purchase_recall_at_600": -0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.4765625,
+          "purchase_recall_at_600": 0.15625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.546875,
+          "purchase_recall_at_600": 0.140625
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.06,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.0859375,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.5,
+          "purchase_recall_at_600": 0.1953125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.5859375,
+          "purchase_recall_at_600": 0.1953125
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.06,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.109375,
+        "purchase_recall_at_600": -0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.546875,
+          "purchase_recall_at_600": 0.203125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.65625,
+          "purchase_recall_at_600": 0.1875
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.06,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1875,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.46875,
+          "purchase_recall_at_600": 0.15625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.65625,
+          "purchase_recall_at_600": 0.15625
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.09,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.265625,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.5234375,
+          "purchase_recall_at_600": 0.140625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.7890625,
+          "purchase_recall_at_600": 0.140625
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.09,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.234375,
+        "purchase_recall_at_600": 0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.546875,
+          "purchase_recall_at_600": 0.125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.78125,
+          "purchase_recall_at_600": 0.140625
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.09,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1875,
+        "purchase_recall_at_600": -0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.5234375,
+          "purchase_recall_at_600": 0.1640625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.7109375,
+          "purchase_recall_at_600": 0.1484375
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.12,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.3046875,
+        "purchase_recall_at_600": 0.0234375
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.53125,
+          "purchase_recall_at_600": 0.1484375
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.8359375,
+          "purchase_recall_at_600": 0.171875
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.12,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.21875,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.5859375,
+          "purchase_recall_at_600": 0.21875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.8046875,
+          "purchase_recall_at_600": 0.21875
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.12,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.3671875,
+        "purchase_recall_at_600": -0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.515625,
+          "purchase_recall_at_600": 0.234375
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.8828125,
+          "purchase_recall_at_600": 0.21875
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.15,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.28125,
+        "purchase_recall_at_600": 0.0078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.640625,
+          "purchase_recall_at_600": 0.203125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.921875,
+          "purchase_recall_at_600": 0.2109375
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.15,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.34375,
+        "purchase_recall_at_600": 0.0078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.5546875,
+          "purchase_recall_at_600": 0.2265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.8984375,
+          "purchase_recall_at_600": 0.234375
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.15,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2734375,
+        "purchase_recall_at_600": 0.0234375
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.6484375,
+          "purchase_recall_at_600": 0.2421875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.921875,
+          "purchase_recall_at_600": 0.265625
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.18,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.21875,
+        "purchase_recall_at_600": 0.03125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.7421875,
+          "purchase_recall_at_600": 0.265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9609375,
+          "purchase_recall_at_600": 0.296875
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.18,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2578125,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.6953125,
+          "purchase_recall_at_600": 0.2421875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.953125,
+          "purchase_recall_at_600": 0.2421875
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.18,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.34375,
+        "purchase_recall_at_600": 0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.6484375,
+          "purchase_recall_at_600": 0.203125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9921875,
+          "purchase_recall_at_600": 0.21875
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.21,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.21875,
+        "purchase_recall_at_600": 0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.7734375,
+          "purchase_recall_at_600": 0.296875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9921875,
+          "purchase_recall_at_600": 0.3125
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.21,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.25,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.7421875,
+          "purchase_recall_at_600": 0.2421875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9921875,
+          "purchase_recall_at_600": 0.2421875
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.21,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2578125,
+        "purchase_recall_at_600": 0.0234375
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.7421875,
+          "purchase_recall_at_600": 0.2421875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.265625
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.24,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2890625,
+        "purchase_recall_at_600": 0.0390625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.7109375,
+          "purchase_recall_at_600": 0.2265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.265625
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.24,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2265625,
+        "purchase_recall_at_600": 0.0078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.7734375,
+          "purchase_recall_at_600": 0.2578125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.265625
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.24,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.234375,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.765625,
+          "purchase_recall_at_600": 0.265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.265625
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.27,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.25,
+        "purchase_recall_at_600": 0.0234375
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.75,
+          "purchase_recall_at_600": 0.2265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.25
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.27,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.234375,
+        "purchase_recall_at_600": 0.0078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.765625,
+          "purchase_recall_at_600": 0.265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.2734375
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.27,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.171875,
+        "purchase_recall_at_600": 0.0234375
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.828125,
+          "purchase_recall_at_600": 0.3125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.3359375
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.3,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.15625,
+        "purchase_recall_at_600": 0.0078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.84375,
+          "purchase_recall_at_600": 0.3046875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.3125
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.3,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1875,
+        "purchase_recall_at_600": 0.0234375
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.8125,
+          "purchase_recall_at_600": 0.296875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.3203125
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.3,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1953125,
+        "purchase_recall_at_600": 0.03125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.8046875,
+          "purchase_recall_at_600": 0.3125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.34375
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 1200
+    },
+    {
+      "branch_mass_per_leaf": 0.0,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.0078125,
+        "purchase_recall_at_600": -0.0234375
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.6875,
+          "purchase_recall_at_600": 0.15625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.6953125,
+          "purchase_recall_at_600": 0.1328125
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.0,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.0390625,
+        "purchase_recall_at_600": -0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.734375,
+          "purchase_recall_at_600": 0.1796875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.7734375,
+          "purchase_recall_at_600": 0.1640625
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.0,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.046875,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.6953125,
+          "purchase_recall_at_600": 0.1640625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.7421875,
+          "purchase_recall_at_600": 0.1640625
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.03,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1484375,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.640625,
+          "purchase_recall_at_600": 0.1015625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.7890625,
+          "purchase_recall_at_600": 0.1015625
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.03,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1640625,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.6796875,
+          "purchase_recall_at_600": 0.109375
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.84375,
+          "purchase_recall_at_600": 0.109375
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.03,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.15625,
+        "purchase_recall_at_600": 0.0078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.671875,
+          "purchase_recall_at_600": 0.15625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.828125,
+          "purchase_recall_at_600": 0.1640625
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.06,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.171875,
+        "purchase_recall_at_600": 0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.75,
+          "purchase_recall_at_600": 0.1953125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.921875,
+          "purchase_recall_at_600": 0.2109375
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.06,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1640625,
+        "purchase_recall_at_600": 0.0078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.765625,
+          "purchase_recall_at_600": 0.203125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9296875,
+          "purchase_recall_at_600": 0.2109375
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.06,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.203125,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.7265625,
+          "purchase_recall_at_600": 0.15625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9296875,
+          "purchase_recall_at_600": 0.15625
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.09,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.203125,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.7734375,
+          "purchase_recall_at_600": 0.140625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9765625,
+          "purchase_recall_at_600": 0.140625
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.09,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.2109375,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.75,
+          "purchase_recall_at_600": 0.125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9609375,
+          "purchase_recall_at_600": 0.125
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.09,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1953125,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.765625,
+          "purchase_recall_at_600": 0.1640625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9609375,
+          "purchase_recall_at_600": 0.1640625
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.12,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1640625,
+        "purchase_recall_at_600": 0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.796875,
+          "purchase_recall_at_600": 0.1484375
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9609375,
+          "purchase_recall_at_600": 0.1640625
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.12,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1796875,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.7734375,
+          "purchase_recall_at_600": 0.21875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.953125,
+          "purchase_recall_at_600": 0.21875
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.12,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.234375,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.765625,
+          "purchase_recall_at_600": 0.234375
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.234375
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.15,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1796875,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.8203125,
+          "purchase_recall_at_600": 0.203125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.203125
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.15,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1875,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.8046875,
+          "purchase_recall_at_600": 0.2265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 0.9921875,
+          "purchase_recall_at_600": 0.2265625
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.15,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1328125,
+        "purchase_recall_at_600": 0.0078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.8671875,
+          "purchase_recall_at_600": 0.2421875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.25
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.18,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.140625,
+        "purchase_recall_at_600": 0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.859375,
+          "purchase_recall_at_600": 0.265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.28125
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.18,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1171875,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.8828125,
+          "purchase_recall_at_600": 0.2421875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.2421875
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.18,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1640625,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.8359375,
+          "purchase_recall_at_600": 0.203125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.203125
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.21,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1015625,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.8984375,
+          "purchase_recall_at_600": 0.296875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.296875
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.21,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.09375,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.90625,
+          "purchase_recall_at_600": 0.2421875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.2421875
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.21,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1328125,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.8671875,
+          "purchase_recall_at_600": 0.2421875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.2421875
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.24,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1015625,
+        "purchase_recall_at_600": 0.015625
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.8984375,
+          "purchase_recall_at_600": 0.2265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.2421875
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.24,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.0625,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.9375,
+          "purchase_recall_at_600": 0.2578125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.2578125
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.24,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.109375,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.890625,
+          "purchase_recall_at_600": 0.265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.265625
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.27,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.1328125,
+        "purchase_recall_at_600": 0.0078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.8671875,
+          "purchase_recall_at_600": 0.2265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.234375
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.27,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.09375,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.90625,
+          "purchase_recall_at_600": 0.265625
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.265625
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.27,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.046875,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.953125,
+          "purchase_recall_at_600": 0.3125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.3125
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.3,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.0390625,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.9609375,
+          "purchase_recall_at_600": 0.3046875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.3046875
+        }
+      },
+      "queries": 128,
+      "seed": 16630,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.3,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.046875,
+        "purchase_recall_at_600": 0.0
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.953125,
+          "purchase_recall_at_600": 0.296875
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.296875
+        }
+      },
+      "queries": 128,
+      "seed": 16631,
+      "width": 2400
+    },
+    {
+      "branch_mass_per_leaf": 0.3,
+      "delta_true_sum_minus_max": {
+        "first_prune_path_survival": 0.046875,
+        "purchase_recall_at_600": 0.0078125
+      },
+      "metrics": {
+        "max_descendant": {
+          "first_prune_path_survival": 0.953125,
+          "purchase_recall_at_600": 0.3125
+        },
+        "true_sum_mass": {
+          "first_prune_path_survival": 1.0,
+          "purchase_recall_at_600": 0.3203125
+        }
+      },
+      "queries": 128,
+      "seed": 16632,
+      "width": 2400
+    }
+  ],
+  "data_access": "none",
+  "evidence_state": "exploratory_synthetic_mechanism_map_not_preregistered_or_public_confirmation",
+  "fixed_target_bonus": 0.3,
+  "fixed_tree": {
+    "branching_factor": 8,
+    "catalog_size": 32768
+  },
+  "interpretation_limit": "A controlled generator map only; it cannot validate Coveo, identify a real-world causal mechanism, or replace the preregistered confirmation.",
+  "queries_per_cell": 128,
+  "schema_version": "ptd_exploratory_synthetic_mass_sweep_v1",
+  "seeds": [
+    16630,
+    16631,
+    16632
+  ],
+  "widths": [
+    600,
+    1200,
+    2400
+  ]
+}

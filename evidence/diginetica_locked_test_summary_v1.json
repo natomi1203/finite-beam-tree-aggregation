@@ -1,0 +1,42 @@
+{
+  "artifact_version": "ptd_diginetica_locked_test_summary_v1",
+  "dataset": "DIGINETICA / CIKM Cup 2016 Track 2",
+  "evidence_state": "locked_test_aggregate_complete",
+  "execution_contract": "diginetica_full_execution_protocol_v3.json",
+  "execution_contract_sha256": "719dc7e7b27b9fee24dd4e1ba87baed34b37dcf5ffd7bffc4cf9135ddf98eddf",
+  "source_aggregate_sha256": "392e1dd8879885bce35dc70d59ee652ac0de58c6b9399c04d27e8b8c910b4898",
+  "input_binding": {
+    "source_archive_sha256": "b7f22f76d5a058978f913a4bdfa9cd1ecd87dd32037cd73e2e39b41857d28f3a",
+    "normalization_manifest_sha256": "8b45dfa6d7791b5a2842b28f0864600a349dad0def4af250c0f7dc673f46c839",
+    "trace_manifest_sha256": "f283238f359f2155a6f22717e65e606d2bf1b1eb4bdf70e82ec443f745770a5f",
+    "trace_audit_sha256": "89f8840bd4b0ca65d37eb635ce13c60c2039ff5186fdd0a9626910d9d1b960d4",
+    "validation_aggregate_sha256": "e025df5872a2cb44b94fb340f74ec395a73884da404b87002911e4700c93206f"
+  },
+  "design": {
+    "analysis_unit": "session_cluster",
+    "eligible_locked_test_purchase_sessions": 2003,
+    "admitted_purchase_labels": 2911,
+    "fixed_tree_seeds": [16630, 16631, 16632],
+    "primary_cell": {"branching_factor": 8, "beam_width": 1200},
+    "primary_estimand": "teacher-context by aggregation interaction in session-equal purchase Recall@600",
+    "supporting_estimand": "same interaction in first-prune correct-purchase-path survival",
+    "bootstrap": {"repetitions": 10000, "seed": 16630},
+    "multiplicity": "Holm across the two width-1200 endpoints within DIGINETICA",
+    "pool_with_yoochoose": false
+  },
+  "primary_result": {
+    "purchase_recall_at_600_interaction_percentage_points": {
+      "estimate": -0.00983973774787554,
+      "ci95": [-0.10519934384138078, 0.08168963485987948],
+      "holm_adjusted_p": 1.0
+    },
+    "first_prune_path_survival_interaction_percentage_points": {
+      "estimate": 0.02000966803762609,
+      "ci95": [-0.09925587808763045, 0.13511478813525745],
+      "holm_adjusted_p": 1.0
+    }
+  },
+  "interpretation": "Neither prespecified endpoint supports the teacher-context-by-aggregation interaction in this independently executed, calendar-split DIGINETICA study. This aggregate is not pooled with YOOCHOOSE, does not identify why prior cross-dataset contrasts differed, and does not establish causal mediation by path survival.",
+  "privacy": "aggregate_only_no_raw_events_purchase_items_query_keys_cluster_keys_or_candidate_rows",
+  "review_disclosure": "The execution was authorized by the user's completion instruction; independent review was waived and that waiver is reported rather than treated as independent oversight."
+}

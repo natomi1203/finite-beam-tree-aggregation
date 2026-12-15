@@ -1,0 +1,45 @@
+{
+  "schema_version": "ptd_otto_final_evidence_v1",
+  "study_state": "completed_locked_test_aggregate_only",
+  "dataset": "OTTO Recommender Systems Dataset",
+  "privacy": "aggregate_only_no_raw_events_item_ids_candidates_query_keys_session_keys_or_row_level_labels",
+  "execution": {
+    "arms": ["max_descendant", "true_sum_mass", "reachability_aware_rank_mixture"],
+    "seeds": [16630, 16631, 16632],
+    "beams": [600, 1200],
+    "return_k": 600,
+    "validation_queries": 10000,
+    "locked_test_queries": 10000,
+    "candidate_cells_per_partition": 18,
+    "candidate_rerun_authorized": false,
+    "locked_test_outcomes_accessed_once": true
+  },
+  "immutable_artifacts": {
+    "validation_aggregate_sha256": "d517159cf9091ade62f2ee1a96c89f8f3b5ba4eba73634ef12aafaeaa2b7a4e5",
+    "validation_decision_sha256": "b0cd6664ff914c40c30c460f0b7f3cf16a3a74197dc3f5a206922f4fdb9d9918",
+    "locked_candidate_matrix_freeze_sha256": "6e8613368b0bdb315ebfce4a663bf0689fd8c5280f39cbd262dec80ffd45b822",
+    "locked_label_admission_authorization_sha256": "9dc4e17cb8544ce0aeeff4dbf57b69609e31c5bfce297ee04bb9f3ac54bba25f",
+    "locked_aggregate_sha256": "4ac456d200abf98214905d2a68ebc5009e60de54bd6c2114653075faea26b1f3"
+  },
+  "metadata_erratum": {
+    "source_artifact": "locked_aggregate_sha256",
+    "legacy_fields": ["schema_version", "evidence_state", "claim_boundary"],
+    "correction": "The immutable aggregate is a locked-test result because evaluation_partition is locked_test and locked_test_accessed is true. The three legacy field values incorrectly say validation. This summary is the non-overwriting correction; no label or candidate artifact was regenerated."
+  },
+  "analysis": {
+    "primary_endpoint": "session_equal_weighted_purchase_recall_at_600",
+    "primary_width": 1200,
+    "primary_holm_family": "adaptive-minus-max and adaptive-minus-true-sum at width 1200",
+    "bootstrap": {"session_clusters": 9852, "fixed_tree_seeds": 3, "repetitions": 10000, "seed": 16630},
+    "locked_test_primary": {
+      "adaptive_minus_max_descendant": {"estimate": -0.00006512127336080355, "ci95": [-0.00039564350721547664, 0.00026296296748623527], "holm_adjusted_p": 1.0},
+      "adaptive_minus_true_sum_mass": {"estimate": 0.0, "ci95": [-0.00010150223304912708, 0.00010150223304912708], "holm_adjusted_p": 1.0}
+    },
+    "locked_test_width_600_sensitivity": {
+      "adaptive_minus_max_descendant": {"estimate": -0.00006534047257811601, "ci95": [-0.000404192971525012, 0.0002707396305142955], "holm_adjusted_p": 1.0},
+      "adaptive_minus_true_sum_mass": {"estimate": -0.000005639012947173727, "ci95": [-0.00005075111652456354, 0.00003383407768304236], "holm_adjusted_p": 1.0}
+    },
+    "supporting_path_survival": "nominal diagnostic only; it is not a mediation or causal test"
+  },
+  "conclusion": "The preregistered label-blind reachability-aware rank mixture did not demonstrate improved robustness or superiority to either fixed aggregation rule in the locked OTTO test. The result does not establish a universal winner among the fixed rules."
+}

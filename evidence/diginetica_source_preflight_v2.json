@@ -1,0 +1,63 @@
+{
+  "chronological_split": {
+    "locked_test": {
+      "end_inclusive": "source_end",
+      "start_inclusive": "2016-04-16"
+    },
+    "minimum_locked_test_purchase_sessions": 1877,
+    "selection_basis": "Calendar boundaries were fixed using source date coverage and eligible-cluster counts only, before any model fit, candidate generation, arm comparison, or metric calculation.",
+    "train": {
+      "end_exclusive": "2016-04-01",
+      "start_inclusive": "2016-01-01"
+    },
+    "validation": {
+      "end_exclusive": "2016-04-16",
+      "start_inclusive": "2016-04-01"
+    }
+  },
+  "eligible_purchase_sessions": {
+    "locked_test": 2003,
+    "train": 1779,
+    "validation": 680
+  },
+  "manifest_version": "ptd_diginetica_source_preflight_v2",
+  "outcome_isolation": {
+    "arm_metrics_computed": false,
+    "candidates_generated": false,
+    "locked_test_outcomes_used_for_selection": false,
+    "model_fitted": false
+  },
+  "power_gate": {
+    "minimum_locked_test_purchase_sessions": 1877,
+    "observed_locked_test_purchase_sessions": 2003,
+    "passed": true
+  },
+  "protocol_version": "ptd_diginetica_execution_v2",
+  "publication_boundary": {
+    "local_path_included": false,
+    "raw_rows_included": false,
+    "row_level_identifiers_included": false
+  },
+  "source": {
+    "archive_name": "dataset-train-diginetica.zip",
+    "bytes": 372730392,
+    "headers_verified": true,
+    "sha256": "b7f22f76d5a058978f913a4bdfa9cd1ecd87dd32037cd73e2e39b41857d28f3a",
+    "zip_integrity": "passed"
+  },
+  "source_counts": {
+    "canonical_purchase_rows": 17997,
+    "canonical_view_rows": 1235380,
+    "exact_duplicate_purchase_rows_removed": 28,
+    "exact_duplicate_view_rows_removed": 0,
+    "purchase_date_max": "2016-06-17",
+    "purchase_date_min": "2016-01-02",
+    "purchase_sessions_without_view_context": 162,
+    "train_observed_items": 78061,
+    "unique_purchase_sessions": 12630,
+    "unique_view_sessions": 310324,
+    "view_date_max": "2016-06-01",
+    "view_date_min": "2016-01-01"
+  },
+  "state": "source_preflight_passed_results_unread"
+}

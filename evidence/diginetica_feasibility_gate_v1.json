@@ -1,0 +1,29 @@
+{
+  "schema_version": "ptd_diginetica_feasibility_gate_v1",
+  "evidence_state": "stopped_before_fit_due_to_insufficient_locked_test_purchase_sessions",
+  "dataset": "DIGINETICA / CIKM Cup 2016 Track 2",
+  "official_source": "https://competitions.codalab.org/competitions/11161",
+  "official_archive_sha256": "b7f22f76d5a058978f913a4bdfa9cd1ecd87dd32037cd73e2e39b41857d28f3a",
+  "preflight_sha256": "267877da28adcd1c91736e77a9fdf5bc246d131d07f7b56dd339a09f6aee8ce3",
+  "power_audit_sha256": "599ccb1ef8adc76f086d3c8532d8c87ba67184bbfae4043eb50a635f8fe46a99",
+  "date_split": {
+    "partition_unit": "calendar_date",
+    "unique_calendar_dates": 169,
+    "validation_start_date": "2016-04-28",
+    "locked_test_start_date": "2016-05-23"
+  },
+  "power_gate": {
+    "minimum_locked_test_purchase_sessions": 1877,
+    "eligible_locked_test_purchase_sessions": 618,
+    "eligible_locked_test_purchase_positions": 650,
+    "purchase_rows_seen_without_item_identity": 2105,
+    "passed": false
+  },
+  "outcome_isolation": {
+    "locked_test_purchase_item_identity_parsed": false,
+    "candidate_generation_started": false,
+    "teacher_or_student_fit_started": false,
+    "locked_test_inference_started": false
+  },
+  "decision": "Stop the preregistered DIGINETICA external-validation study before any fit, candidate generation, label admission, or inference. Report it as an insufficient-sample feasibility result, not as a nonreproduction."
+}
