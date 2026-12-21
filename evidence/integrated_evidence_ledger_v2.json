@@ -1,0 +1,94 @@
+{
+  "schema_version": "ptd_integrated_evidence_ledger_v2",
+  "paper": "Finite-Beam Tree Aggregation: Controlled and Falsification Studies",
+  "pooling_policy": "No estimates are statistically pooled across datasets or studies.",
+  "records": [
+    {
+      "study": "synthetic_historical",
+      "artifact": "synthetic_boundary_v1_reproduced.json",
+      "sha256": "521348b42ff17237f739f0de08b128d17fea4af9b382c5270f1060cf23308509",
+      "status": "byte_reproduced_but_superseded_for_inference",
+      "claim_boundary": "Aggregation arms used different targets in 24575 of 24576 query pairs."
+    },
+    {
+      "study": "synthetic_corrected",
+      "artifact": "synthetic_boundary_paired_v2.json",
+      "sha256": "9521bf35ace0ba38435940706c825413e7f604c078c79082584b16c26ee0df60",
+      "status": "paired_synthetic_mechanism_map",
+      "claim_boundary": "Synthetic only; not public-data confirmation or causal-mechanism evidence."
+    },
+    {
+      "study": "synthetic_reconciliation",
+      "artifact": "synthetic_reference_reconciliation_v2.json",
+      "sha256": "514e54491f99cf653abc26fc3f37de911d4b3f941c56a84d9bdf7105ffd34fa3",
+      "status": "defect_root_cause_and_non_overwriting_correction"
+    },
+    {
+      "study": "yoochoose_validation",
+      "artifact": "yoochoose_controlled_validation_summary_v2.json",
+      "sha256": "5011c281cd59c61a70245fdb1adea4a585021a369a00fdcd859cad06381eab29",
+      "status": "validation_only_author_waiver_not_confirmatory"
+    },
+    {
+      "study": "yoochoose_locked_test",
+      "artifact": "yoochoose_locked_test_summary_v1.json",
+      "sha256": "b36601123dc4ff2b436678aa09d7c399f4e075e8b6758b493a11e67933e270c9",
+      "status": "author_authorized_after_trace_audit_not_independently_reviewed"
+    },
+    {
+      "study": "yoochoose_final_execution_provenance",
+      "artifact": "yoochoose_final_execution_proof_v1.json",
+      "sha256": "249ad6b3e2bece3b587c112bb8e5a6fc88b90c448f8fbd283a62b7fe79375a11",
+      "status": "archived_execution_log_git_lineage_and_aggregate_summary_mapping_verified_live_protected_rehash_unavailable"
+    },
+    {
+      "study": "diginetica_date_disjoint_feasibility",
+      "artifact": "diginetica_feasibility_gate_v1.json",
+      "sha256": "a11c9d89b209d629f159ecfa1f26a0305ab456e65432233a19c54bc438c8e5c5",
+      "status": "stopped_before_fit_due_to_sample_gate"
+    },
+    {
+      "study": "diginetica_calendar_split_locked_test",
+      "artifact": "diginetica_locked_test_summary_v1.json",
+      "sha256": "a5fe95829156d269493a6d6ef41396f20168eada0b5aa341bd13d3e9d2a5dc9d",
+      "status": "locked_aggregate_author_waiver_not_independently_reviewed"
+    },
+    {
+      "study": "diginetica_count_flow",
+      "artifact": "diginetica_count_flow_v1.json",
+      "sha256": "d7293e4261f37b72c6568776c231e3240f4720b9af94cd2d5fcee847a5bfc657",
+      "status": "aggregate_unit_reconciliation_row_membership_private"
+    },
+    {
+      "study": "otto_locked_test",
+      "artifact": "otto_final_evidence_v1.json",
+      "sha256": "35cbe4790428fe749d388dc0d05c4d598ac3b90eceaaa8e9db49be993d063e71",
+      "status": "locked_test_aggregate_no_public_independent_review_record"
+    },
+    {
+      "study": "otto_registration_timeline",
+      "artifact": "otto_registration_timeline_v1.json",
+      "sha256": "8bbe59a5c981cf836e59af0c5a60aec610f61484d04e54fd70c75d5e76dcd50b",
+      "status": "commit_dated_plan_binding_and_terminal_evidence_chronology"
+    },
+    {
+      "study": "exploratory_mass_sweep",
+      "artifact": "exploratory_mass_sweep_v1.json",
+      "sha256": "0beb398b16e2af18f14ef926d6b215ff6b13a921a08fed6f5618a2b74609f5d4",
+      "status": "post_analysis_data_free_counterexample_not_public_data_evidence"
+    },
+    {
+      "study": "review_disclosure",
+      "artifact": "review_gate_status_v1.json",
+      "sha256": "d254a1121e450e6f9b6cee08a41b02ac325c51c8501469828a153b704a6bfc5c",
+      "status": "technical_audit_author_waiver_and_independent_review_are_distinguished"
+    },
+    {
+      "study": "runtime_lineage",
+      "artifact": "runtime_lineage_manifest_v1.json",
+      "sha256": "4127ece9a19dbad8ae753c5375c7f9b4ec8276d8946bac6783ca9b3fc07e9932",
+      "status": "public_hash_chain_with_explicit_protected_execution_boundaries"
+    }
+  ],
+  "global_claim_boundary": "The evidence supports the reported aggregate null or inconclusive findings and synthetic correction. It does not prove equivalence, universal ineffectiveness, causal mediation, online lift, or end-to-end reproducibility of protected executions."
+}

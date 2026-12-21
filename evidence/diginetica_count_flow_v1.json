@@ -1,0 +1,35 @@
+{
+  "schema_version": "ptd_diginetica_aggregate_count_flow_v1",
+  "source_preflight_sha256": "c68bcf3a0587533ca93f290844c9a3b71e7ab4d16b54422b5306eddfc6ca5672",
+  "full_execution_protocol_sha256": "719dc7e7b27b9fee24dd4e1ba87baed34b37dcf5ffd7bffc4cf9135ddf98eddf",
+  "locked_summary_sha256": "a5fe95829156d269493a6d6ef41396f20168eada0b5aa341bd13d3e9d2a5dc9d",
+  "canonical_source": {
+    "view_rows": 1235380,
+    "purchase_rows": 17997,
+    "unique_view_sessions": 310324,
+    "unique_purchase_sessions": 12630,
+    "purchase_sessions_without_view_context": 162,
+    "train_observed_items": 78061
+  },
+  "frozen_execution_inputs": {
+    "filtered_train_events": 18995,
+    "train_view_events": 16350,
+    "train_transaction_events": 2645,
+    "eligible_item_universe": 78061,
+    "validation_target_blind_queries": 722,
+    "locked_test_target_blind_queries": 2136
+  },
+  "locked_evaluation": {
+    "eligible_purchase_sessions": 2003,
+    "admitted_purchase_labels": 2911,
+    "analysis_unit": "session_cluster"
+  },
+  "count_semantics": {
+    "train_observed_items": "distinct candidate-universe items observed in the frozen train period",
+    "filtered_train_events": "view and transaction events admitted to the frozen fitting input",
+    "target_blind_queries": "purchase-timed contexts generated before reading purchase item identity",
+    "admitted_purchase_labels": "distinct evaluable purchase labels admitted only after the candidate matrix froze"
+  },
+  "not_a_single_attrition_chain": "The item census, event rows, query contexts, sessions, and labels use different units and must not be subtracted from one another.",
+  "remaining_boundary": "Row-level membership and per-exclusion counts remain private; this aggregate record reconciles published totals but does not permit row-level re-execution."
+}

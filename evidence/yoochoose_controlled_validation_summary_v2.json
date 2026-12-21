@@ -1,0 +1,40 @@
+{
+  "schema_version": "ptd_yoochoose_controlled_validation_summary_v2",
+  "evidence_state": "validation_only_author_waiver_not_confirmatory",
+  "dataset": "YOOCHOOSE",
+  "source_revision": "246dc1be9627fa7664fbce8c991883a90b692289",
+  "aggregate_report_sha256": "50a2046b06777a2f545d7ff314496f1c7c93748580d7aa65c10d6db97f24d8a8",
+  "post_admission_trace_audit_sha256": "4c14c5207d0e248c9d8448d113731b62a7b4f4a00c3c964b3c48ca377e8e9a0f",
+  "authorization": {
+    "review_mode": "author_waiver_no_independent_review",
+    "independent_review_completed": false,
+    "locked_test_accessed": false,
+    "candidate_rerun": false
+  },
+  "cohort": {
+    "canonical_validation_purchase_labels": 238246,
+    "session_clusters": 37523,
+    "exact_duplicate_keys_normalized": 70,
+    "exact_duplicate_rows_removed": 71
+  },
+  "primary_interaction": {
+    "estimand": "(contextual_true_sum-contextual_max)-(item_only_true_sum-item_only_max)",
+    "branching_factor": 8,
+    "beam_width": 1200,
+    "seed_handling": "cluster rates averaged over seeds 16630, 16631, and 16632 before paired session-cluster bootstrap",
+    "bootstrap_repetitions": 10000,
+    "bootstrap_seed": 16630,
+    "holm_family": "Recall and path-survival endpoints within this validation report",
+    "purchase_recall_at_600": {
+      "estimate": 0.000010437179640068502,
+      "ci95": [-0.00019967401395125728, 0.00022506926317589104],
+      "holm_adjusted_p": 0.9049095090490951
+    },
+    "first_prune_correct_purchase_path_survival": {
+      "estimate": -0.0014976711256338802,
+      "ci95": [-0.0019374160765760502, -0.0010643227048662415],
+      "holm_adjusted_p": 0.00039996000399960006
+    }
+  },
+  "interpretation": "The preregistered primary Recall interaction is inconclusive in this validation-only, author-waived analysis. The supporting path-survival interaction is negative. These results do not support the proposed teacher-context explanation and neither open nor substitute for the locked test."
+}

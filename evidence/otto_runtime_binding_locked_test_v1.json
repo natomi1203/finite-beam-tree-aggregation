@@ -1,0 +1,41 @@
+{
+  "access": {
+    "locked_test_metrics_accessed": false,
+    "locked_test_order_item_identities_read": false,
+    "raw_rows_published": false
+  },
+  "execution": {
+    "arms": [
+      "max_descendant",
+      "true_sum_mass",
+      "reachability_aware_rank_mixture"
+    ],
+    "beam_widths": [
+      600,
+      1200
+    ],
+    "evaluation_partition": "locked_test",
+    "expected_candidate_cells": 18,
+    "labels_forbidden": true,
+    "locked_test_forbidden": false,
+    "no_clobber": true,
+    "output_namespace": "private-otto-reachability-locked-test-v1",
+    "queries": 10000,
+    "return_k": 600,
+    "seeds": [
+      16630,
+      16631,
+      16632
+    ]
+  },
+  "input_manifest_sha256": {
+    "locked_test_cohort": "b883291ac3b78edf0327b2a8d51eb68b2eee2f75278ec68f81387f7ae9fda329",
+    "ptd_compatibility": "cefa68635013f1a8423db4fa1b9fa7a7a0feb72dc8dea1922ea0e1b8ac30ddef",
+    "train_only_checkpoints": "a19931afeaacfffa9e5333adb83bb7350db26334184b53e4c17c60d7dbdc42fb"
+  },
+  "paper_id": "ptd-reachability-aware-aggregation",
+  "runtime_source_revision": "752b9dba473a2c97edde791ae096fe7d275a357d",
+  "schema_version": "ptd_otto_locked_candidate_runtime_binding_v1",
+  "state": "frozen_before_locked_test_candidate_generation",
+  "validation_decision_sha256": "b0cd6664ff914c40c30c460f0b7f3cf16a3a74197dc3f5a206922f4fdb9d9918"
+}

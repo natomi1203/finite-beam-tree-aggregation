@@ -1,0 +1,39 @@
+{
+  "schema_version": "ptd_public_runtime_lineage_manifest_v1",
+  "public_reference": {
+    "boundary_py_sha256": "ad417e39be29c7f8aba8ca64f28b172ea849b9a6e46a392b11b48aa72849a492",
+    "factorial_py_sha256": "43cb4b6a0ec843dfd8b9ec0aeb6444c85336806e0e215e70f3c7e4a39da3c05c",
+    "role": "interface_and_mechanism_reference_not_proof_of_protected_execution_equivalence"
+  },
+  "yoochoose": {
+    "design_protocol_sha256": "d806dbc17c144fa08bcd980826237c7c8495588a15a78dfb46013612dd4ff959",
+    "pending_runtime_binding_sha256": "4b8cc17614291dd0b2ee1de331c6e0679eb2289e726c3e99e6f9c69d36363693",
+    "pending_runtime_source_revision": "cfbccdcc45d58159a17ba8daf69fbbfa07e00233",
+    "locked_summary_sha256": "b36601123dc4ff2b436678aa09d7c399f4e075e8b6758b493a11e67933e270c9",
+    "archived_final_execution_proof_sha256": "249ad6b3e2bece3b587c112bb8e5a6fc88b90c448f8fbd283a62b7fe79375a11",
+    "status": "archived_execution_log_git_lineage_aggregate_and_public_summary_mapping_verified",
+    "equivalence_claim": "The archived chain verifies the executed local reference pipeline and committed aggregate summary; the separate pending production-adapter binding still does not bind this outcome.",
+    "live_protected_artifact_rehash_available": false
+  },
+  "diginetica": {
+    "full_execution_protocol_sha256": "719dc7e7b27b9fee24dd4e1ba87baed34b37dcf5ffd7bffc4cf9135ddf98eddf",
+    "implementation_revision": "d66e13eb7f293e212ed17d8886a86b489cc963c2",
+    "locked_summary_sha256": "a5fe95829156d269493a6d6ef41396f20168eada0b5aa341bd13d3e9d2a5dc9d",
+    "normalization_manifest_sha256": "8b45dfa6d7791b5a2842b28f0864600a349dad0def4af250c0f7dc673f46c839",
+    "trace_manifest_sha256": "f283238f359f2155a6f22717e65e606d2bf1b1eb4bdf70e82ec443f745770a5f",
+    "trace_audit_sha256": "89f8840bd4b0ca65d37eb635ce13c60c2039ff5186fdd0a9626910d9d1b960d4",
+    "status": "protocol_and_aggregate_hash_chain_public_under_aggregate_only_boundary",
+    "equivalence_claim": "bounded_to_named_manifests_whose_contents_are_not_public"
+  },
+  "otto": {
+    "frozen_validation_protocol_sha256": "3d0a3f6615b492e731650686b394d330ee6cd120fa4dd1f813c028808a85bc98",
+    "validation_runtime_revision": "78b11a7c05abc172c4deb2e59f21d4e09b2430b3",
+    "locked_runtime_revision": "752b9dba473a2c97edde791ae096fe7d275a357d",
+    "validation_binding_sha256": "b6b42c5c3901c8c6215efa5810fea6d82bce93cea4ed956330cfb71dbb319b68",
+    "locked_binding_sha256": "9684b6fd34cc0523ed08f8b613c4957f6593ad46a7de59e6b75f614a25988865",
+    "final_summary_sha256": "35cbe4790428fe749d388dc0d05c4d598ac3b90eceaaa8e9db49be993d063e71",
+    "status": "protocol_runtime_revisions_input_digests_freezes_and_aggregate_are_public",
+    "equivalence_claim": "hash_bound_but_private_inputs_and_candidate_rows_are_not_public"
+  },
+  "publication_boundary": "No raw row, session, query, item, candidate, local path, object URI, or secret is included."
+}

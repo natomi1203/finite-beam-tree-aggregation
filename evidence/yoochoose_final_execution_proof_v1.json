@@ -1,0 +1,125 @@
+{
+  "schema_version": "ptd_yoochoose_final_execution_proof_v1",
+  "evidence_state": "archived_execution_provenance_verified",
+  "verified_at_utc": "2026-12-21T15:57:23Z",
+  "dataset": "YOOCHOOSE",
+  "archived_session_log": {
+    "bytes": 116819545,
+    "sha256": "7ed224fbc724e9d67580d3dabda2213e7798fa8617b063331a2dfad9034bb6fc",
+    "published": false,
+    "publication_boundary": "The protected log is not redistributed because it contains internal paths and unrelated private execution records."
+  },
+  "source_history": {
+    "candidate_recovery_commit": "52e7f1ba3e7563644e2f30a6619e385c9dd907e3",
+    "candidate_runtime_optimization_commit": "eb1ad84065ad6991b948aa25fe8de1e60fbb0759",
+    "locked_admission_code_commit": "ac6f5e87dc2ce26a123a97a3dd6b1ac243288988",
+    "locked_admission_code_sha256": "1ee7ce02740ef768b07f4ce8b61f32dbd47392a43dc821a78a8dcd1dd74b58ff",
+    "public_summary_commit": "58c82aa6e20c9e663907233ce280ba82fe57d222",
+    "public_summary_commit_parent": "ac6f5e87dc2ce26a123a97a3dd6b1ac243288988",
+    "public_summary_commit_tree": "da9171c4278d1c410579caf51fc9b32a9d2e506a"
+  },
+  "bound_artifacts": {
+    "trace_manifest_sha256": "77d12f7cf7dd62e1d7e8c1279bbc7375a20a1f67c4ed53a4927cf53703b355db",
+    "trace_audit_sha256": "690a76a14fd6bd13b20435c49e24b19253942a9613078124449d107967ec0b59",
+    "context_manifest_sha256": "b579ac72e5182e9040c91d5ccc510d1a658a1388b63be9e86622ed2d2d58da46",
+    "checkpoint_manifest_sha256": "8036300b9da0865615f18f8e11589e94163f79809e1a7a135b11110739e163d1",
+    "eligible_items_sha256": "357077792f683833c8a3a98f2d6d13d754ff1821805d09d7dd6ef73ecd7cd629",
+    "normalization_manifest_sha256": "8f03014ff2229a7a555abff409e2c0f299a446a2e01796af766e106e054269e4",
+    "source_buys_sha256": "0c5c0f5084da2ff703c15d7d72298136e4243806adc3e29eccfa920ce3e24e23",
+    "locked_aggregate_sha256": "44fa3aee9068b82d9a69d47f7239ca7a9ec06e01fef130c47c941bb708fc5ee9",
+    "public_summary_sha256": "b36601123dc4ff2b436678aa09d7c399f4e075e8b6758b493a11e67933e270c9"
+  },
+  "execution": {
+    "candidate_traces": 48,
+    "queries_per_trace": 126477,
+    "return_k": 600,
+    "candidate_matrix_audited_before_label_admission": true,
+    "successful_locked_aggregate_completions_observed": 1,
+    "candidate_rerun_after_label_admission_observed": false,
+    "raw_locked_test_purchase_rows": 189395,
+    "canonical_labels": 189323,
+    "exact_duplicate_rows_removed": 72,
+    "session_clusters": 22388,
+    "locked_test_accessed": true,
+    "aggregate_only": true
+  },
+  "archived_events": [
+    {
+      "line": 34794,
+      "ordinal": 46244,
+      "timestamp_utc": "2026-12-01T00:55:19.937Z",
+      "role": "candidate_matrix_audit_completed",
+      "raw_record_sha256": "82033ef4602d638c553a3fcd87825c47da594c546549213d7eea25c60d464c82",
+      "required_output_tokens": ["queries_per_trace", "126477", "traces", "48"]
+    },
+    {
+      "line": 34800,
+      "ordinal": 46250,
+      "timestamp_utc": "2026-12-01T00:55:30.701Z",
+      "role": "candidate_manifest_and_audit_hashes_captured",
+      "raw_record_sha256": "d86156cdd254f1010cf493cd65319bbad36e4e82d2f2f28bc3938119ed0ea920",
+      "required_output_tokens": ["77d12f7cf7dd62e1d7e8c1279bbc7375a20a1f67c4ed53a4927cf53703b355db", "690a76a14fd6bd13b20435c49e24b19253942a9613078124449d107967ec0b59"]
+    },
+    {
+      "line": 34866,
+      "ordinal": 46316,
+      "timestamp_utc": "2026-12-01T00:58:02.208Z",
+      "role": "locked_admission_code_committed",
+      "raw_record_sha256": "671ad36f9e52737d12537572fae4625e70d435e855752cb331dcffa743669873",
+      "required_output_tokens": ["ac6f5e8", "stage locked-test aggregate admission"]
+    },
+    {
+      "line": 34925,
+      "ordinal": 46375,
+      "timestamp_utc": "2026-12-01T00:59:14.510Z",
+      "role": "all_locked_input_hashes_captured",
+      "raw_record_sha256": "c21235bae92f3e45ad79601041098a60f1ea41a6633b189c61072c1a529a81ed",
+      "required_output_tokens": ["77d12f7cf7dd62e1d7e8c1279bbc7375a20a1f67c4ed53a4927cf53703b355db", "690a76a14fd6bd13b20435c49e24b19253942a9613078124449d107967ec0b59", "b579ac72e5182e9040c91d5ccc510d1a658a1388b63be9e86622ed2d2d58da46", "8036300b9da0865615f18f8e11589e94163f79809e1a7a135b11110739e163d1", "357077792f683833c8a3a98f2d6d13d754ff1821805d09d7dd6ef73ecd7cd629", "8f03014ff2229a7a555abff409e2c0f299a446a2e01796af766e106e054269e4", "0c5c0f5084da2ff703c15d7d72298136e4243806adc3e29eccfa920ce3e24e23"]
+    },
+    {
+      "line": 35036,
+      "ordinal": 46486,
+      "timestamp_utc": "2026-12-01T01:06:58.821Z",
+      "role": "locked_label_admission_and_aggregate_completed",
+      "raw_record_sha256": "1ed9c904c97db86b4c85d3fcedeccbc5fce886943e114611cba99938b2e25a55",
+      "required_output_tokens": ["locked_test_purchase_rows_admitted", "189395", "canonical_validation_purchase_labels", "189323", "exact_duplicate_rows_removed", "72", "traces", "48"]
+    },
+    {
+      "line": 35043,
+      "ordinal": 46493,
+      "timestamp_utc": "2026-12-01T01:07:09.924Z",
+      "role": "locked_aggregate_hash_and_statistics_captured",
+      "raw_record_sha256": "32a21798e4b758d3b3d0206e889026fe72c0773359ff9295a932588ece518663",
+      "required_output_tokens": ["44fa3aee9068b82d9a69d47f7239ca7a9ec06e01fef130c47c941bb708fc5ee9", "locked_test_label_aggregate", "locked True", "22388", "-0.00021811550538862443", "-0.0004630075583921657"]
+    },
+    {
+      "line": 35184,
+      "ordinal": 46634,
+      "timestamp_utc": "2026-12-01T01:12:08.757Z",
+      "role": "full_tests_and_public_summary_mapping_passed",
+      "raw_record_sha256": "018f17c5a15eb68185b00101941d0324286e57d93a06d82f457c944f4d7ba960",
+      "required_output_tokens": ["Ran 59 tests", "OK", "locked aggregate-to-public-summary audit: PASS"]
+    },
+    {
+      "line": 35191,
+      "ordinal": 46641,
+      "timestamp_utc": "2026-12-01T01:12:20.443Z",
+      "role": "public_summary_committed",
+      "raw_record_sha256": "2016218e543688c433ee8c12a242afbca679db46f3f92aff475c67694e1db00f",
+      "required_output_tokens": ["58c82aa", "record audit-gated locked-test result"]
+    }
+  ],
+  "verification": {
+    "archived_log_full_digest_verified": true,
+    "event_record_digests_verified": true,
+    "event_completion_statuses_verified": true,
+    "required_outputs_verified": true,
+    "source_commits_verified": true,
+    "admission_code_blob_verified": true,
+    "public_summary_commit_blob_verified": true,
+    "public_summary_current_copy_verified": true,
+    "live_protected_artifact_rehash_available": false,
+    "independent_review_completed": false
+  },
+  "claim_boundary": "This proves, from the preserved execution log and Git objects, that the bound 48-trace YOOCHOOSE locked matrix was audited, one aggregate-only locked-label evaluation completed, the aggregate hash and statistics were captured, and the committed public summary was programmatically matched to that aggregate. The deleted protected row-level artifacts cannot be rehashed live, and this record is not independent scientific review."
+}

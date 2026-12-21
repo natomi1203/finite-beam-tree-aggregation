@@ -1,0 +1,35 @@
+{
+  "schema_version": "ptd_otto_registration_timeline_v1",
+  "repository_history": "purchase-aware-retrieval-research",
+  "events": [
+    {
+      "commit": "e99b4a783d5e256161405a5cdaf40c03c5388616",
+      "committed_at": "2026-11-28T19:20:14+09:00",
+      "event": "initial_reachability_preregistration"
+    },
+    {
+      "commit": "32f552d450aa399cc5c607b1a7c3421ba7d65e02",
+      "committed_at": "2026-12-01T08:57:36+09:00",
+      "event": "validation_model_contract_frozen",
+      "protocol_sha256": "3d0a3f6615b492e731650686b394d330ee6cd120fa4dd1f813c028808a85bc98"
+    },
+    {
+      "commit": "6932145bd819f6edf67b5abe8904cebd6324e42e",
+      "committed_at": "2026-12-01T10:33:38+09:00",
+      "event": "validation_candidate_runtime_binding_frozen",
+      "runtime_source_revision": "78b11a7c05abc172c4deb2e59f21d4e09b2430b3"
+    },
+    {
+      "commit": "6de4d2081b97df5ea13f43a042c2b510dbcc0071",
+      "committed_at": "2026-12-01T18:45:40+09:00",
+      "event": "locked_candidate_inputs_bound",
+      "runtime_source_revision": "752b9dba473a2c97edde791ae096fe7d275a357d"
+    },
+    {
+      "commit": "20b860f206ca26932ac150653a4fcc3ce55829b2",
+      "committed_at": "2026-12-02T11:20:00+09:00",
+      "event": "terminal_locked_test_evidence_finalized"
+    }
+  ],
+  "interpretation": "Repository history shows that the study plan and validation binding preceded the locked-test evidence. It does not by itself establish independent review or reproduce protected candidate rows."
+}
