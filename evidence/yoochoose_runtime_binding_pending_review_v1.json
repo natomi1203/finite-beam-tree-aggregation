@@ -1,0 +1,91 @@
+{
+  "access": {
+    "locked_test_outcomes_accessed": false,
+    "locked_test_predictions_accessed": false,
+    "matched_esmm_results_accessed": false,
+    "production_authorization": false
+  },
+  "bindings": {
+    "candidate_construction_sha256": "0f9f99a7497a2c8ec3c6c9d2deb28a87239e288bcf40b74e9d44505e058a078d",
+    "container_image_digest": "sha256:2f7aa737f7485ed92c1594ca64d76b09a264d9d53c67924264eda35150e973ee",
+    "evaluation_code_sha256": "7cfa0221806a12b691e99497c3246e0648e7d379c7cbbc79ca58f7e54f405ddc",
+    "prepared_manifest_sha256": "c310f145a1a85fa474a8a64d72d821e46f0040039aac814ed9e58600b7fc79b3",
+    "runtime_source_revision": "cfbccdcc45d58159a17ba8daf69fbbfa07e00233",
+    "split_membership_sha256": "cd1c523230a398e92b983de95dc91dc940d2d4772b911302ece204b8cfd5bc06",
+    "student_configuration_sha256": "e822f4ba8b86088f2681e616dfe7315583c11e3a8bc055ee376dd19a8f81d4a8",
+    "teacher_calibration_rows_sha256": "c28028128ded43a008b5fa9da3dcfc1681f86bea8ce43ddb7ef7898ab7e36f40",
+    "teacher_training_rows_sha256": "bcb783f7505800f402d5b79bf7ca7c84228431d4bacb57c20061a924df7c0cb9",
+    "training_budget_sha256": "401ea0f7e87e54dde07d29c1acdf978bc23ac88e9f4990c896135e279ac7ebbc",
+    "tree_sha256": "4f5cc117728e2e68356ff759c1eed7f494884620d5e3c61ea8675b36fa39c924"
+  },
+  "dataset": "YOOCHOOSE RecSys Challenge 2015",
+  "execution": {
+    "automatic_retries": false,
+    "evaluation_cells": 24,
+    "manual_resource_recovery_requires_recorded_amendment": true,
+    "no_clobber": true,
+    "preserve_terminal_failures": true,
+    "rerun_after_final_outcome_access": false,
+    "return_k": 600,
+    "student_fits": 12,
+    "teacher_checkpoints": 6
+  },
+  "final_cohort": "locked_test",
+  "freeze": {
+    "contract_frozen": false,
+    "frozen_at_utc": null,
+    "independent_review_status": "pending",
+    "review_record_sha256": null
+  },
+  "paper_id": "ptd-controlled-factorial",
+  "partitions": {
+    "final_evaluation": "locked_test",
+    "final_outcomes_available_to_training_or_calibration": false,
+    "student_fit": [
+      "teacher_fit",
+      "teacher_calibration"
+    ],
+    "teacher_calibration": "disjoint_train_only_calibration_partition",
+    "teacher_fit": "train_only_teacher_fit_partition",
+    "teacher_fit_calibration_validation_and_final_are_pairwise_disjoint": true,
+    "validation": "frozen_validation_partition"
+  },
+  "private_row_schema": {
+    "analysis_unit": "session",
+    "public_export": "aggregate_only_no_session_or_query_identifiers",
+    "required_metrics": [
+      "purchase_recall_at_600",
+      "first_prune_correct_purchase_path_survival",
+      "paired_candidate_jaccard",
+      "candidate_set_sha256",
+      "latency_ms",
+      "peak_accelerator_memory_bytes"
+    ],
+    "schema_version": "ptd_factorial_private_row_v1"
+  },
+  "schema_version": "ptd_factorial_runtime_contract_v1",
+  "state": "binding_pending_review",
+  "teacher_ablation": {
+    "family": "matched_esmm",
+    "joint_score": "calibrated_click_probability_times_post_click_purchase_probability",
+    "only_difference": "strictly_earlier_session_history_available_or_replaced_by_fixed_mask",
+    "same_architecture": true,
+    "same_optimizer_and_budget": true,
+    "same_sampling": true,
+    "same_train_only_calibration": true,
+    "same_training_rows": true
+  },
+  "terminal_manifest_schema": {
+    "all_attempts_preserved": true,
+    "collection_complete_requires_all_records_complete": true,
+    "evaluation_records": 24,
+    "multiple_attempts_require_recovery_amendment": true,
+    "schema_version": "ptd_factorial_terminal_manifest_v1",
+    "statuses": [
+      "complete",
+      "failed"
+    ],
+    "student_records": 12,
+    "teacher_records": 6
+  }
+}

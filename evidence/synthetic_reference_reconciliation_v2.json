@@ -1,0 +1,58 @@
+{
+  "schema_version": "ptd_synthetic_reference_reconciliation_v2",
+  "evidence_state": "historical_result_reproduced_pairing_defect_corrected",
+  "historical": {
+    "summary_sha256": "89be482d0a49a580df992159f5ba440b1f0d836fb00b2531be27b3ed65edbd9a",
+    "runner_sha256": "2413099245033adaa7340750c82f3ab92f68040148fa594186d3a83db90602ca",
+    "reference_boundary_sha256": "ad417e39be29c7f8aba8ca64f28b172ea849b9a6e46a392b11b48aa72849a492",
+    "expected_source_result_sha256": "521348b42ff17237f739f0de08b128d17fea4af9b382c5270f1060cf23308509",
+    "reproduced_source_result_sha256": "521348b42ff17237f739f0de08b128d17fea4af9b382c5270f1060cf23308509",
+    "queries_per_cell": 256,
+    "registered_cells": 192,
+    "purchase_recall_at_600_direction_counts": {
+      "positive": 8,
+      "negative": 22,
+      "zero": 2
+    },
+    "first_prune_path_survival_direction_counts": {
+      "positive": 12,
+      "negative": 19,
+      "zero": 1
+    }
+  },
+  "pairing_audit": {
+    "defect": "historical stable_target serialized the entire cell including aggregation",
+    "consequence": "aggregation arms usually evaluated different target items and therefore different leaf-score vectors",
+    "aggregation_pairs_times_queries": 24576,
+    "same_target_by_hash_collision": 1,
+    "different_target": 24575,
+    "valid_matched_aggregation_contrast": false
+  },
+  "corrected": {
+    "schema_version": "ptd_synthetic_boundary_paired_v2",
+    "runner_sha256": "a500462d7c956298cf85088f47e00f78bdfbfad68388c31db2ac491791244f67",
+    "source_result_sha256": "9521bf35ace0ba38435940706c825413e7f604c078c79082584b16c26ee0df60",
+    "correction": "target hash excludes aggregation and both arms consume the same target and leaf-score vector",
+    "queries_per_cell": 256,
+    "registered_cells": 192,
+    "purchase_recall_at_600_direction_counts": {
+      "positive": 5,
+      "negative": 16,
+      "zero": 11
+    },
+    "first_prune_path_survival_direction_counts": {
+      "positive": 12,
+      "negative": 11,
+      "zero": 9
+    },
+    "nonzero_same_direction_recall_and_survival": {
+      "same_direction": 14,
+      "eligible_comparisons": 20
+    },
+    "branching_32_width_1200_identical_seed_pairs": {
+      "identical": 24,
+      "total": 24
+    }
+  },
+  "claim_boundary": "The historical file is byte-reproduced but invalid as a matched aggregation contrast. The corrected paired map supersedes it for synthetic inference. Neither artifact changes public-data aggregates or identifies a real-data mechanism."
+}

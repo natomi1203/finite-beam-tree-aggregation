@@ -1,0 +1,30 @@
+{
+  "schema_version": "ptd_student_target_edge_cases_v1",
+  "source_revision": "644160ff8d22f2296e11a9d4fc708014c9bac426",
+  "source_bindings": {
+    "ptd_student_py_sha256": "e07c53c67a09f6fcdefe021b934da94d313a89111b4e80b4190e1902163c3273",
+    "ptd_training_py_sha256": "4fd50d2ac7c39106e7fac763a231caf792b3d8884af4482b1fc34603a03d728b"
+  },
+  "candidate_sampling": {
+    "candidates_per_positive": 64,
+    "positive_item_included": true,
+    "negative_items": 63,
+    "negative_sampling": "deterministic_without_replacement_from_train_eligible_items"
+  },
+  "tree": {
+    "fixed_depth": true,
+    "padding_candidates": false,
+    "child_enumeration": "only children containing at least one train-eligible tree item"
+  },
+  "sparse_teacher_mass": {
+    "unsampled_catalog_item_mass": 0.0,
+    "child_without_a_sampled_descendant_mass": 0.0,
+    "true_sum_mass": "sum of sampled descendant teacher scores",
+    "max_descendant": "maximum sampled descendant teacher score, defaulting to zero when absent"
+  },
+  "normalization": {
+    "positive_total_mass": "divide each child mass by the sibling total",
+    "zero_total_mass": "uniform distribution over the parent's existing children"
+  },
+  "scope": "This record documents executed target-materialization edge cases. It does not imply an exhaustive full-catalog teacher sum."
+}

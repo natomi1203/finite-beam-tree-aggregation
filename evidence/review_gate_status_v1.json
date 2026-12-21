@@ -1,0 +1,41 @@
+{
+  "schema_version": "ptd_public_review_gate_status_v1",
+  "purpose": "Distinguish technical audits, author waivers, and independent review without treating one as another.",
+  "studies": {
+    "yoochoose_validation": {
+      "technical_trace_audit_sha256": "4c14c5207d0e248c9d8448d113731b62a7b4f4a00c3c964b3c48ca377e8e9a0f",
+      "authorization": "author_waiver",
+      "independent_review_completed": false,
+      "dated_public_decision_record": false,
+      "evidence_role": "validation_only_not_confirmatory"
+    },
+    "yoochoose_locked_test": {
+      "technical_trace_audit_sha256": "690a76a14fd6bd13b20435c49e24b19253942a9613078124449d107967ec0b59",
+      "authorization": "author_authorized_after_complete_candidate_matrix_and_trace_audit",
+      "independent_review_completed": false,
+      "dated_public_decision_record": false,
+      "candidate_rerun_authorized": false,
+      "final_execution_proof_sha256": "249ad6b3e2bece3b587c112bb8e5a6fc88b90c448f8fbd283a62b7fe79375a11",
+      "final_execution_proof": "archived_log_and_git_lineage_verified_live_row_level_rehash_unavailable",
+      "evidence_role": "locked_test_aggregate_with_verified_archived_execution_provenance_not_independently_reviewed"
+    },
+    "diginetica_locked_test": {
+      "technical_trace_audit_sha256": "89f8840bd4b0ca65d37eb635ce13c60c2039ff5186fdd0a9626910d9d1b960d4",
+      "authorization": "author_waiver",
+      "independent_review_completed": false,
+      "dated_public_decision_record": false,
+      "candidate_rerun_authorized": false,
+      "evidence_role": "external_locked_test_aggregate_not_independently_reviewed"
+    },
+    "otto_locked_test": {
+      "technical_freeze_records_public": true,
+      "validation_decision_sha256": "b0cd6664ff914c40c30c460f0b7f3cf16a3a74197dc3f5a206922f4fdb9d9918",
+      "locked_label_admission_authorization_sha256": "9dc4e17cb8544ce0aeeff4dbf57b69609e31c5bfce297ee04bb9f3ac54bba25f",
+      "independent_review_completed": null,
+      "independent_review_public_record": false,
+      "candidate_rerun_authorized": false,
+      "evidence_role": "locked_test_aggregate_with_public_freeze_chain_but_no_public_independent_review_record"
+    }
+  },
+  "interpretation": "A digest or trace audit establishes artifact integrity checks, not independent scientific approval. Null denotes that completion cannot be determined from the public record."
+}

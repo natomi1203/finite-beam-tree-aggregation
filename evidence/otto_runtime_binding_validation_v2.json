@@ -1,0 +1,28 @@
+{
+  "schema_version": "ptd_otto_candidate_runtime_binding_v2",
+  "state": "frozen_before_v5_candidate_generation",
+  "paper_id": "ptd-reachability-aware-aggregation",
+  "protocol_sha256": "3d0a3f6615b492e731650686b394d330ee6cd120fa4dd1f813c028808a85bc98",
+  "prior_model_contract_sha256": "12b4155828c2d44abc98f1193b6420e2fa5623ca670a5b3884eb5d4c0ceaeb6f",
+  "runtime_source_revision": "78b11a7c05abc172c4deb2e59f21d4e09b2430b3",
+  "input_manifest_sha256": {
+    "validation_cohort": "4721394f93ac751ab3bee3f5267da5d25a886743d0d0a32a486b7ab62c15d3b1",
+    "ptd_compatibility": "cefa68635013f1a8423db4fa1b9fa7a7a0feb72dc8dea1922ea0e1b8ac30ddef",
+    "train_only_checkpoints": "a19931afeaacfffa9e5333adb83bb7350db26334184b53e4c17c60d7dbdc42fb"
+  },
+  "execution": {
+    "output_namespace": "private-otto-reachability-validation-v5",
+    "seeds": [16630, 16631, 16632],
+    "arms": ["max_descendant", "true_sum_mass", "reachability_aware_rank_mixture"],
+    "beam_widths": [600, 1200],
+    "return_k": 600,
+    "queries": 10000,
+    "expected_candidate_cells": 18,
+    "no_clobber": true,
+    "labels_forbidden": true,
+    "locked_test_forbidden": true
+  },
+  "superseded_attempts": {
+    "private-otto-reachability-validation-v4": "excluded_from_analysis: candidate manifests omitted runtime_source_revision"
+  }
+}
